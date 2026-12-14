@@ -1,0 +1,14 @@
+---
+title: "𝟯𝟬,𝟬𝟬𝟬 𝗙𝗜𝗡𝗚𝗘𝗥𝗟𝗜𝗡𝗚𝗦, 𝟯 𝗙𝗜𝗦𝗛 𝗖𝗔𝗚𝗘𝗦! 𝗕𝗔𝗚𝗢𝗡𝗚 𝗣𝗔𝗚𝗞𝗔𝗞𝗔𝗞𝗜𝗧𝗔𝗔𝗡 𝗣𝗔𝗥𝗔 𝗦𝗔 𝗙𝗔𝗧𝗜𝗠𝗔 𝗙𝗜𝗦𝗛𝗘𝗥𝗙𝗢𝗟𝗞𝗦!"
+link: "https://tabacocity.com.ph/2026/11/25/%f0%9d%9f%af%f0%9d%9f%ac%f0%9d%9f%ac%f0%9d%9f%ac%f0%9d%9f%ac-%f0%9d%97%99%f0%9d%97%9c%f0%9d%97%a1%f0%9d%97%9a%f0%9d%97%98%f0%9d%97%a5%f0%9d%97%9f%f0%9d%97%9c%f0%9d%97%a1%f0%9d%97%9a%f0%9d%97%a6/"
+date: "2026-11-25T08:35:07"
+modified: "2026-11-25T08:35:08"
+id: 22140
+---
+May bagong oportunidad para sa 86 members ng Fatima Fisherfolks Farmers Agriculture Cooperative (FAFFACO) sa Barangay Fatima, Tabaco City!
+
+Sa tulong ng Bureau of Fisheries and Aquatic Resources (BFAR) Region V, nakatanggap ang kooperatiba ng tatlong units ng marine fish cages na may kabuuang 30,000 fingerlings o 10,000 fingerlings bawat cage.
+
+Inaasahang magsisilbing dagdag na livelihood opportunity ang proyekto para sa mga miyembro ng kooperatiba sa pamamagitan ng fish cage culture at aquaculture.
+
+#TabacoCity (https://www.facebook.com/hashtag/tabacocity?__cft__[0]=AZhf-vJq-06RLgJzKHj05A-Eo1yPpNC8W0bJy-gqy71bLtrPYL1Mr2rzvvXX1Otx81mxUhZzjh0Cppph67XKK7ojKOxrNtOnhP9A3xP2JAxvIE-gMeUsYzu3b_piFMGu_zkN0NTkWsPbkKS6JqSMaWB4qlV28qtOX5sCoXb_jqGVFZtpUfmPFQAziFlSWNQ&__tn__=*NK-R) (https://www.facebook.com/hashtag/faffaco?__cft__[0]=AZhf-vJq-06RLgJzKHj05A-Eo1yPpNC8W0bJy-gqy71bLtrPYL1Mr2rzvvXX1Otx81mxUhZzjh0Cppph67XKK7ojKOxrNtOnhP9A3xP2JAxvIE-gMeUsYzu3b_piFMGu_zkN0NTkWsPbkKS6JqSMaWB4qlV28qtOX5sCoXb_jqGVFZtpUfmPFQAziFlSWNQ&__tn__=*NK-R)#FAFFACO (https://www.facebook.com/hashtag/faffaco?__cft__[0]=AZhf-vJq-06RLgJzKHj05A-Eo1yPpNC8W0bJy-gqy71bLtrPYL1Mr2rzvvXX1Otx81mxUhZzjh0Cppph67XKK7ojKOxrNtOnhP9A3xP2JAxvIE-gMeUsYzu3b_piFMGu_zkN0NTkWsPbkKS6JqSMaWB4qlV28qtOX5sCoXb_jqGVFZtpUfmPFQAziFlSWNQ&__tn__=*NK-R) (https://www.facebook.com/hashtag/bfarregionv?__cft__[0]=AZhf-vJq-06RLgJzKHj05A-Eo1yPpNC8W0bJy-gqy71bLtrPYL1Mr2rzvvXX1Otx81mxUhZzjh0Cppph67XKK7ojKOxrNtOnhP9A3xP2JAxvIE-gMeUsYzu3b_piFMGu_zkN0NTkWsPbkKS6JqSMaWB4qlV28qtOX5sCoXb_jqGVFZtpUfmPFQAziFlSWNQ&__tn__=*NK-R)#BFARRegionV (https://www.facebook.com/hashtag/bfarregionv?__cft__[0]=AZhf-vJq-06RLgJzKHj05A-Eo1yPpNC8W0bJy-gqy71bLtrPYL1Mr2rzvvXX1Otx81mxUhZzjh0Cppph67XKK7ojKOxrNtOnhP9A3xP2JAxvIE-gMeUsYzu3b_piFMGu_zkN0NTkWsPbkKS6JqSMaWB4qlV28qtOX5sCoXb_jqGVFZtpUfmPFQAziFlSWNQ&__tn__=*NK-R) (https://www.facebook.com/hashtag/fisherfolklivelihood?__cft__[0]=AZhf-vJq-06RLgJzKHj05A-Eo1yPpNC8W0bJy-gqy71bLtrPYL1Mr2rzvvXX1Otx81mxUhZzjh0Cppph67XKK7ojKOxrNtOnhP9A3xP2JAxvIE-gMeUsYzu3b_piFMGu_zkN0NTkWsPbkKS6JqSMaWB4qlV28qtOX5sCoXb_jqGVFZtpUfmPFQAziFlSWNQ&__tn__=*NK-R)#FisherfolkLivelihood (https://www.facebook.com/hashtag/fisherfolklivelihood?__cft__[0]=AZhf-vJq-06RLgJzKHj05A-Eo1yPpNC8W0bJy-gqy71bLtrPYL1Mr2rzvvXX1Otx81mxUhZzjh0Cppph67XKK7ojKOxrNtOnhP9A3xP2JAxvIE-gMeUsYzu3b_piFMGu_zkN0NTkWsPbkKS6JqSMaWB4qlV28qtOX5sCoXb_jqGVFZtpUfmPFQAziFlSWNQ&__tn__=*NK-R)

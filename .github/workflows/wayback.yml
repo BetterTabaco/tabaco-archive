@@ -1,0 +1,34 @@
+# Every 2 hours: submit the next batch of URLs to the Wayback Machine (about 100 minutes of work),
+# then commit the progress (wayback/state.tsv) and the record (wayback/ARCHIVED.tsv).
+# Once everything is archived, runs finish in seconds and commit nothing.
+name: wayback
+on:
+  schedule:
+    - cron: '41 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      minutes: { description: 'Minutes of work', default: '100' }
+permissions:
+  contents: write
+concurrency: wayback
+jobs:
+  wayback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/wayback.mjs --minutes "${{ inputs.minutes || '100' }}" | tail -n 12 | tee summary.txt
+      - name: Commit progress
+        if: always()
+        run: |
+          node scripts/wayback.mjs --report > report.txt
+          cat report.txt >> "$GITHUB_STEP_SUMMARY"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add wayback/state.tsv wayback/ARCHIVED.tsv
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -q -m "Wayback: $(grep -o '^[0-9]* submitted' summary.txt || echo progress)" -m "$(cat report.txt)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 20; done
+          exit 1

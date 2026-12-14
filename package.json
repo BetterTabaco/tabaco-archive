@@ -1,0 +1,15 @@
+{
+  "name": "tabaco-archive",
+  "private": true,
+  "type": "module",
+  "description": "An open archive of the Tabaco City website and the budget documents BetterTabaco.org cites.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "snapshot": "node scripts/snapshot.mjs",
+    "wayback": "node scripts/wayback.mjs",
+    "report": "node scripts/wayback.mjs --report"
+  }
+}
