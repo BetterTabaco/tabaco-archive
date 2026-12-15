@@ -107,16 +107,16 @@ LGU Tabaco publishes official reports, budgets, and project updates regularly. C
 ##### Recent Posts
 
 -
-NOTICE OF AWARD (NOA)- to KARANGAHAN CONSTRUCTION AND HARDWARE SUPPLIES, OPC, J.O.- Labor, Materials and Equipment Rental for Pasko Tabaqueno 2026 A RAY OF LIGHT: Christmas Decorations for the City Plaza and SP Park at Tabaco City. (https://tabacocity.com.ph/2026/12/10/notice-of-award-noa-to-karangahan-construction-and-hardware-supplies-opc-j-o-labor-materials-and-equipment-rental-for-pasko-tabaqueno-2026-a-ray-of-light-christmas-decorations-for-the-city-pl/)
-December 10, 2026
+NOTICE OF AWARD (NOA)- to JOAQUINS NON-SPECIALIZED WHOLESALE TRADING, Janitorial Supplies, Supply & Delivery of Alcohol and Tissue for Executive Departments, 1, Lot (PR 2197, PhilGEPS Ref. No. 6322447) (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-joaquins-non-specialized-wholesale-trading-janitorial-supplies-supply-delivery-of-alcohol-and-tissue-for-executive-departments-1-lot-pr-2197-philgeps-ref-no-632/)
+December 15, 2026
 
 -
-NOTICE OF AWARD (NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Construction Projects, JO – Labor, Equipment Rental and Materials for the Improvement of Slaughterhouse Facility at San Carlos, TabacoCity, ,1, Lot (PR 2238, PhilGEPS Ref. No. 6318452) (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-and-construction-supply-construction-projects-jo-labor-equipment-rental-and-materials-for-the-improvement-of-slaughterhouse-facility-at-san-carlos-tabac/)
-December 7, 2026
+NOTICE OF AWARD NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Supply & Delivery of Electrical Materials and Supplies for the Repair /Maintenance of Street Lights, City Plaza Perimeter Lights, Along Tabaco Ligao Road, Tabaco / Tiwi Road and Complex, etc., 1, Lot (PR 2147, PhilGEPS Ref. No. 6322388) (https://tabacocity.com.ph/2026/12/15/five-m-hardware-and-construction-supply-electrical-supplies-supply-delivery-of-electrical-materials-and-supplies-for-the-repair-maintenance-of-street-lights-city-plaza-perimeter-lights-alon/)
+December 15, 2026
 
 -
-NOTICE OF AWARD (NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Hardware and Construction Supplies, Supply & Delivery of Various Hardware Materials and Supplies for the Repair and Maintenance Work of Various Public Bldg. (CHU, CSWD, LegislativeBldg., Super Health Center, etc., 1, Lot (PR 2137, PhilGEPS Ref. No. 6318423) (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-andco-nstruction-supply-hardware-and-construction-supplies-supply-delivery-of-various-hardware-materials-and-supplies-for-the-repair-and-maintenance-w/)
-December 7, 2026
+NOTICE OF AWARD (NOA)- to ST. DOMINIC PHARMACY, Medical Supplies and Laboratory Instrument, for the Supply and Delivery of Dengue Kit for CHU. (PR 2128, PhilGEPS Ref. No. 13301191) (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-st-dominic-pharmacy-medical-supplies-and-laboratory-instrument-for-the-supply-and-delivery-of-dengue-kit-for-chu-pr-2128-philgeps-ref-no-13301191/)
+December 15, 2026
 
 City Seal
 

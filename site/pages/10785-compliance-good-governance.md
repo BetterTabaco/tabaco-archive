@@ -72,6 +72,30 @@ Coming Soon
 - All Post
 - Bids and Awards Committee
 
+## NOTICE OF AWARD (NOA)- to JOAQUINS NON-SPECIALIZED WHOLESALE TRADING, Janitorial Supplies, Supply & Delivery of Alcohol and Tissue for Executive… (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-joaquins-non-specialized-wholesale-trading-janitorial-supplies-supply-delivery-of-alcohol-and-tissue-for-executive-departments-1-lot-pr-2197-philgeps-ref-no-632/)
+
+December 15, 2026/
+
+No Comments (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-joaquins-non-specialized-wholesale-trading-janitorial-supplies-supply-delivery-of-alcohol-and-tissue-for-executive-departments-1-lot-pr-2197-philgeps-ref-no-632/#respond)
+
+Read More (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-joaquins-non-specialized-wholesale-trading-janitorial-supplies-supply-delivery-of-alcohol-and-tissue-for-executive-departments-1-lot-pr-2197-philgeps-ref-no-632/)
+
+## NOTICE OF AWARD NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Supply & Delivery of Electrical Materials and Supplies for… (https://tabacocity.com.ph/2026/12/15/five-m-hardware-and-construction-supply-electrical-supplies-supply-delivery-of-electrical-materials-and-supplies-for-the-repair-maintenance-of-street-lights-city-plaza-perimeter-lights-alon/)
+
+December 15, 2026/
+
+No Comments (https://tabacocity.com.ph/2026/12/15/five-m-hardware-and-construction-supply-electrical-supplies-supply-delivery-of-electrical-materials-and-supplies-for-the-repair-maintenance-of-street-lights-city-plaza-perimeter-lights-alon/#respond)
+
+Read More (https://tabacocity.com.ph/2026/12/15/five-m-hardware-and-construction-supply-electrical-supplies-supply-delivery-of-electrical-materials-and-supplies-for-the-repair-maintenance-of-street-lights-city-plaza-perimeter-lights-alon/)
+
+## NOTICE OF AWARD (NOA)- to ST. DOMINIC PHARMACY, Medical Supplies and Laboratory Instrument, for the Supply and Delivery of Dengue… (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-st-dominic-pharmacy-medical-supplies-and-laboratory-instrument-for-the-supply-and-delivery-of-dengue-kit-for-chu-pr-2128-philgeps-ref-no-13301191/)
+
+December 15, 2026/
+
+No Comments (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-st-dominic-pharmacy-medical-supplies-and-laboratory-instrument-for-the-supply-and-delivery-of-dengue-kit-for-chu-pr-2128-philgeps-ref-no-13301191/#respond)
+
+Read More (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-st-dominic-pharmacy-medical-supplies-and-laboratory-instrument-for-the-supply-and-delivery-of-dengue-kit-for-chu-pr-2128-philgeps-ref-no-13301191/)
+
 ## NOTICE OF AWARD (NOA)- to KARANGAHAN CONSTRUCTION AND HARDWARE SUPPLIES, OPC, J.O.- Labor, Materials and Equipment Rental for Pasko Tabaqueno… (https://tabacocity.com.ph/2026/12/10/notice-of-award-noa-to-karangahan-construction-and-hardware-supplies-opc-j-o-labor-materials-and-equipment-rental-for-pasko-tabaqueno-2026-a-ray-of-light-christmas-decorations-for-the-city-pl/)
 
 December 10, 2026/
@@ -95,30 +119,6 @@ December 7, 2026/
 No Comments (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-andco-nstruction-supply-hardware-and-construction-supplies-supply-delivery-of-various-hardware-materials-and-supplies-for-the-repair-and-maintenance-w/#respond)
 
 Read More (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-andco-nstruction-supply-hardware-and-construction-supplies-supply-delivery-of-various-hardware-materials-and-supplies-for-the-repair-and-maintenance-w/)
-
-## NOTICE OF AWARD (NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Construction Projects, JO – Labor, Equipment Rental and Materials… (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-and-construction-supply-construction-projects-jo-labor-equipment-rental-and-materials-for-the-rental-stairway-pathways-at-rawis-san-miguel-island-tabac/)
-
-December 7, 2026/
-
-No Comments (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-and-construction-supply-construction-projects-jo-labor-equipment-rental-and-materials-for-the-rental-stairway-pathways-at-rawis-san-miguel-island-tabac/#respond)
-
-Read More (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-and-construction-supply-construction-projects-jo-labor-equipment-rental-and-materials-for-the-rental-stairway-pathways-at-rawis-san-miguel-island-tabac/)
-
-## NOTICE OF AWARD (NOA)- to 144 CUBITS BUILDERS AND SUPPLY, Electrical Supplies, JO – Labor and Materials for the Power… (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-144-cubits-builders-and-supply-electrical-supplies-jo-labor-and-materials-for-the-power-and-energy-supply-at-city-terminal-pawa-tabaco-city-1-lot-pr-2124-philgeps-r/)
-
-December 7, 2026/
-
-No Comments (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-144-cubits-builders-and-supply-electrical-supplies-jo-labor-and-materials-for-the-power-and-energy-supply-at-city-terminal-pawa-tabaco-city-1-lot-pr-2124-philgeps-r/#respond)
-
-Read More (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-144-cubits-builders-and-supply-electrical-supplies-jo-labor-and-materials-for-the-power-and-energy-supply-at-city-terminal-pawa-tabaco-city-1-lot-pr-2124-philgeps-r/)
-
-## INVITATION TO BID (ITB)- Supply and Delivery of Desktop Computer Sets for Various Department of the City Government of Tabaco,… (https://tabacocity.com.ph/2026/12/07/invitation-to-bid-itb-supply-and-delivery-of-desktop-computer-sets-for-various-department-of-the-city-government-of-tabaco-general-services-office-tabaco-city-contract-id-cb_goods_2026-12-0021/)
-
-December 7, 2026/
-
-No Comments (https://tabacocity.com.ph/2026/12/07/invitation-to-bid-itb-supply-and-delivery-of-desktop-computer-sets-for-various-department-of-the-city-government-of-tabaco-general-services-office-tabaco-city-contract-id-cb_goods_2026-12-0021/#respond)
-
-Read More (https://tabacocity.com.ph/2026/12/07/invitation-to-bid-itb-supply-and-delivery-of-desktop-computer-sets-for-various-department-of-the-city-government-of-tabaco-general-services-office-tabaco-city-contract-id-cb_goods_2026-12-0021/)
 
 Load More (https://tabacocity.com.ph/wp-json/wp/v2/pages/page/2/?per_page=100&page=2&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle%2Ccontent%2Cexcerpt)
 

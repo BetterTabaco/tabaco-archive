@@ -479,7 +479,7 @@ S |
 
 7 (https://tabacocity.com.ph/2026/12/07/) | 8 | 9 | 10 (https://tabacocity.com.ph/2026/12/10/) | 11 | 12 | 13 |
 
-14 | 15 | 16 | 17 | 18 | 19 | 20 |
+14 | 15 (https://tabacocity.com.ph/2026/12/15/) | 16 | 17 | 18 | 19 | 20 |
 
 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 
@@ -491,23 +491,23 @@ S |
 ##### Latest Posts
 
 -
+NOTICE OF AWARD (NOA)- to JOAQUINS NON-SPECIALIZED WHOLESALE TRADING, Janitorial Supplies, Supply & Delivery of Alcohol and Tissue for Executive Departments, 1, Lot (PR 2197, PhilGEPS Ref. No. 6322447) (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-joaquins-non-specialized-wholesale-trading-janitorial-supplies-supply-delivery-of-alcohol-and-tissue-for-executive-departments-1-lot-pr-2197-philgeps-ref-no-632/)
+December 15, 2026
+
+-
+NOTICE OF AWARD NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Supply & Delivery of Electrical Materials and Supplies for the Repair /Maintenance of Street Lights, City Plaza Perimeter Lights, Along Tabaco Ligao Road, Tabaco / Tiwi Road and Complex, etc., 1, Lot (PR 2147, PhilGEPS Ref. No. 6322388) (https://tabacocity.com.ph/2026/12/15/five-m-hardware-and-construction-supply-electrical-supplies-supply-delivery-of-electrical-materials-and-supplies-for-the-repair-maintenance-of-street-lights-city-plaza-perimeter-lights-alon/)
+December 15, 2026
+
+-
+NOTICE OF AWARD (NOA)- to ST. DOMINIC PHARMACY, Medical Supplies and Laboratory Instrument, for the Supply and Delivery of Dengue Kit for CHU. (PR 2128, PhilGEPS Ref. No. 13301191) (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-st-dominic-pharmacy-medical-supplies-and-laboratory-instrument-for-the-supply-and-delivery-of-dengue-kit-for-chu-pr-2128-philgeps-ref-no-13301191/)
+December 15, 2026
+
+-
 NOTICE OF AWARD (NOA)- to KARANGAHAN CONSTRUCTION AND HARDWARE SUPPLIES, OPC, J.O.- Labor, Materials and Equipment Rental for Pasko Tabaqueno 2026 A RAY OF LIGHT: Christmas Decorations for the City Plaza and SP Park at Tabaco City. (https://tabacocity.com.ph/2026/12/10/notice-of-award-noa-to-karangahan-construction-and-hardware-supplies-opc-j-o-labor-materials-and-equipment-rental-for-pasko-tabaqueno-2026-a-ray-of-light-christmas-decorations-for-the-city-pl/)
 December 10, 2026
 
 -
 NOTICE OF AWARD (NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Construction Projects, JO – Labor, Equipment Rental and Materials for the Improvement of Slaughterhouse Facility at San Carlos, TabacoCity, ,1, Lot (PR 2238, PhilGEPS Ref. No. 6318452) (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-and-construction-supply-construction-projects-jo-labor-equipment-rental-and-materials-for-the-improvement-of-slaughterhouse-facility-at-san-carlos-tabac/)
-December 7, 2026
-
--
-NOTICE OF AWARD (NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Hardware and Construction Supplies, Supply & Delivery of Various Hardware Materials and Supplies for the Repair and Maintenance Work of Various Public Bldg. (CHU, CSWD, LegislativeBldg., Super Health Center, etc., 1, Lot (PR 2137, PhilGEPS Ref. No. 6318423) (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-andco-nstruction-supply-hardware-and-construction-supplies-supply-delivery-of-various-hardware-materials-and-supplies-for-the-repair-and-maintenance-w/)
-December 7, 2026
-
--
-NOTICE OF AWARD (NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Construction Projects, JO – Labor, Equipment Rental and Materials for the Rental Stairway Pathways at Rawis, San Miguel Island, Tabaco City, 1, Lot (PR 2233, PhilGEPS Ref. No. 6318408) (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-and-construction-supply-construction-projects-jo-labor-equipment-rental-and-materials-for-the-rental-stairway-pathways-at-rawis-san-miguel-island-tabac/)
-December 7, 2026
-
--
-NOTICE OF AWARD (NOA)- to 144 CUBITS BUILDERS AND SUPPLY, Electrical Supplies, JO – Labor and Materials for the Power and Energy Supply at City Terminal, Pawa, Tabaco City, 1, Lot (PR 2124, PhilGEPS Ref. No. 6318390) (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-144-cubits-builders-and-supply-electrical-supplies-jo-labor-and-materials-for-the-power-and-energy-supply-at-city-terminal-pawa-tabaco-city-1-lot-pr-2124-philgeps-r/)
 December 7, 2026
 
 -
@@ -586,7 +586,7 @@ Schools Division Office - Tabaco City
 
 A summary of public access to the City Government of Tabaco document repository.
 
-16Visitor Access Records
+17Visitor Access Records
 
 0Document Downloads
 
@@ -605,12 +605,12 @@ A summary of public access to the City Government of Tabaco document repository.
 - 25–345
 - 35–443
 - 45–591
-- 60+1
+- 60+2
 
 ### Visitor Demographics
 
+- Male8
 - Female8
-- Male7
 - Prefer not to say1
 
 ### Visitor Locations
@@ -624,15 +624,15 @@ Bacoor City
 2
 
 -
+Bacacay
+1
+
+-
 Bacacay, Albay
 1
 
 -
 City Of Tabaco
-1
-
--
-Pili
 1
 
 ### Most Downloaded Documents
