@@ -46,53 +46,53 @@ Llorente St., Quinale-Cabasan, Tabaco City, Albay
 - All Post
 - Bids and Awards Committee
 
-## NOTICE OF AWARD (NOA)- to JOAQUINS NON-SPECIALIZED WHOLESALE TRADING, Janitorial Supplies, Supply & Delivery of Alcohol and Tissue for Executive… (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-joaquins-non-specialized-wholesale-trading-janitorial-supplies-supply-delivery-of-alcohol-and-tissue-for-executive-departments-1-lot-pr-2197-philgeps-ref-no-632/)
+## NOTICE TO PROCEED (NTP)- to GRELIPS CONSTRUCTION & DEVELOPMENT, Construction Projects, Repair / Rehabilitation of Various Infrastructure Projects (Irrigation Canal,… (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-v/)
 
-December 15, 2026/
+December 16, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-joaquins-non-specialized-wholesale-trading-janitorial-supplies-supply-delivery-of-alcohol-and-tissue-for-executive-departments-1-lot-pr-2197-philgeps-ref-no-632/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-v/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-joaquins-non-specialized-wholesale-trading-janitorial-supplies-supply-delivery-of-alcohol-and-tissue-for-executive-departments-1-lot-pr-2197-philgeps-ref-no-632/)
+Read More (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-v/)
 
-## NOTICE OF AWARD NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Supply & Delivery of Electrical Materials and Supplies for… (https://tabacocity.com.ph/2026/12/15/five-m-hardware-and-construction-supply-electrical-supplies-supply-delivery-of-electrical-materials-and-supplies-for-the-repair-maintenance-of-street-lights-city-plaza-perimeter-lights-alon/)
+## NOTICE OF AWARD (NOA)- to GRELIPS CONSTRUCTION & DEVELOPMENT, Construction Projects, Repair / Rehabilitation of Various Infrastructure Projects (Irrigation Canal,… (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-var/)
 
-December 15, 2026/
+December 16, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/15/five-m-hardware-and-construction-supply-electrical-supplies-supply-delivery-of-electrical-materials-and-supplies-for-the-repair-maintenance-of-street-lights-city-plaza-perimeter-lights-alon/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-var/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/15/five-m-hardware-and-construction-supply-electrical-supplies-supply-delivery-of-electrical-materials-and-supplies-for-the-repair-maintenance-of-street-lights-city-plaza-perimeter-lights-alon/)
+Read More (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-var/)
 
-## NOTICE OF AWARD (NOA)- to ST. DOMINIC PHARMACY, Medical Supplies and Laboratory Instrument, for the Supply and Delivery of Dengue… (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-st-dominic-pharmacy-medical-supplies-and-laboratory-instrument-for-the-supply-and-delivery-of-dengue-kit-for-chu-pr-2128-philgeps-ref-no-13301191/)
+## NOTICE TO PROCEED (NTP)- FIRST OMB CONSTRUCTION AND DEVELOPMENT CORP., Construction Projects, Rehabilitation of Various Risk Mitigating Structures Various Barangays,… (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-first-omb-construction-and-development-corp-construction-projects-rehabilitation-of-various-risk-mitigating-structures-various-barangays-tabaco-city-contract-id-no-cb_inf/)
 
-December 15, 2026/
+December 16, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-st-dominic-pharmacy-medical-supplies-and-laboratory-instrument-for-the-supply-and-delivery-of-dengue-kit-for-chu-pr-2128-philgeps-ref-no-13301191/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-first-omb-construction-and-development-corp-construction-projects-rehabilitation-of-various-risk-mitigating-structures-various-barangays-tabaco-city-contract-id-no-cb_inf/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-st-dominic-pharmacy-medical-supplies-and-laboratory-instrument-for-the-supply-and-delivery-of-dengue-kit-for-chu-pr-2128-philgeps-ref-no-13301191/)
+Read More (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-first-omb-construction-and-development-corp-construction-projects-rehabilitation-of-various-risk-mitigating-structures-various-barangays-tabaco-city-contract-id-no-cb_inf/)
 
-## NOTICE OF AWARD (NOA)- to KARANGAHAN CONSTRUCTION AND HARDWARE SUPPLIES, OPC, J.O.- Labor, Materials and Equipment Rental for Pasko Tabaqueno… (https://tabacocity.com.ph/2026/12/10/notice-of-award-noa-to-karangahan-construction-and-hardware-supplies-opc-j-o-labor-materials-and-equipment-rental-for-pasko-tabaqueno-2026-a-ray-of-light-christmas-decorations-for-the-city-pl/)
+## NOTICE OF AWARD (NOA)- to COTTON CITY MARKETING CORP., Printing Services, Supply & Delivery of Polo Shirt with Print for… (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cotton-city-marketing-corp-printing-services-supply-delivery-of-polo-shirt-with-print-for-sdo-tabaco-city-24th-foundinganniversary-82121500-2400-piece-pr-2218-p/)
 
-December 10, 2026/
+December 16, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/10/notice-of-award-noa-to-karangahan-construction-and-hardware-supplies-opc-j-o-labor-materials-and-equipment-rental-for-pasko-tabaqueno-2026-a-ray-of-light-christmas-decorations-for-the-city-pl/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cotton-city-marketing-corp-printing-services-supply-delivery-of-polo-shirt-with-print-for-sdo-tabaco-city-24th-foundinganniversary-82121500-2400-piece-pr-2218-p/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/10/notice-of-award-noa-to-karangahan-construction-and-hardware-supplies-opc-j-o-labor-materials-and-equipment-rental-for-pasko-tabaqueno-2026-a-ray-of-light-christmas-decorations-for-the-city-pl/)
+Read More (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cotton-city-marketing-corp-printing-services-supply-delivery-of-polo-shirt-with-print-for-sdo-tabaco-city-24th-foundinganniversary-82121500-2400-piece-pr-2218-p/)
 
-## NOTICE OF AWARD (NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Construction Projects, JO – Labor, Equipment Rental and Materials… (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-and-construction-supply-construction-projects-jo-labor-equipment-rental-and-materials-for-the-improvement-of-slaughterhouse-facility-at-san-carlos-tabac/)
+## NOTICE TO PROCEED (NTP)- to CPQ COMPUTER CENTER, Information Technology Parts & Accessories & Perip, Supply and Delivery of I.T.… (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-o/)
 
-December 7, 2026/
+December 16, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-and-construction-supply-construction-projects-jo-labor-equipment-rental-and-materials-for-the-improvement-of-slaughterhouse-facility-at-san-carlos-tabac/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-o/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-and-construction-supply-construction-projects-jo-labor-equipment-rental-and-materials-for-the-improvement-of-slaughterhouse-facility-at-san-carlos-tabac/)
+Read More (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-o/)
 
-## NOTICE OF AWARD (NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Hardware and Construction Supplies, Supply & Delivery of Various… (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-andco-nstruction-supply-hardware-and-construction-supplies-supply-delivery-of-various-hardware-materials-and-supplies-for-the-repair-and-maintenance-w/)
+## NOTICE OF AWARD (NOA)- to CPQ COMPUTER CENTER, Information Technology Parts & Accessories & Perip, Supply and Delivery of I.T.… (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-of/)
 
-December 7, 2026/
+December 16, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-andco-nstruction-supply-hardware-and-construction-supplies-supply-delivery-of-various-hardware-materials-and-supplies-for-the-repair-and-maintenance-w/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-of/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-andco-nstruction-supply-hardware-and-construction-supplies-supply-delivery-of-various-hardware-materials-and-supplies-for-the-repair-and-maintenance-w/)
+Read More (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-of/)
 
 Load More (https://tabacocity.com.ph/wp-json/wp/v2/pages/page/2/?per_page=100&page=2&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle%2Ccontent%2Cexcerpt)
 

@@ -107,16 +107,16 @@ LGU Tabaco publishes official reports, budgets, and project updates regularly. C
 ##### Recent Posts
 
 -
-NOTICE OF AWARD (NOA)- to JOAQUINS NON-SPECIALIZED WHOLESALE TRADING, Janitorial Supplies, Supply & Delivery of Alcohol and Tissue for Executive Departments, 1, Lot (PR 2197, PhilGEPS Ref. No. 6322447) (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-joaquins-non-specialized-wholesale-trading-janitorial-supplies-supply-delivery-of-alcohol-and-tissue-for-executive-departments-1-lot-pr-2197-philgeps-ref-no-632/)
-December 15, 2026
+NOTICE TO PROCEED (NTP)- to GRELIPS CONSTRUCTION & DEVELOPMENT, Construction Projects, Repair / Rehabilitation of Various Infrastructure Projects (Irrigation Canal, FloodControl & Spillway), Various Barangays, Tabaco City Contract ID No. CB_INFRA_2026-08-0003, 72103300,1, Lot (PR 1179, PhilGEPS Ref. No. 6281447) (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-v/)
+December 16, 2026
 
 -
-NOTICE OF AWARD NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Supply & Delivery of Electrical Materials and Supplies for the Repair /Maintenance of Street Lights, City Plaza Perimeter Lights, Along Tabaco Ligao Road, Tabaco / Tiwi Road and Complex, etc., 1, Lot (PR 2147, PhilGEPS Ref. No. 6322388) (https://tabacocity.com.ph/2026/12/15/five-m-hardware-and-construction-supply-electrical-supplies-supply-delivery-of-electrical-materials-and-supplies-for-the-repair-maintenance-of-street-lights-city-plaza-perimeter-lights-alon/)
-December 15, 2026
+NOTICE OF AWARD (NOA)- to GRELIPS CONSTRUCTION & DEVELOPMENT, Construction Projects, Repair / Rehabilitation of Various Infrastructure Projects (Irrigation Canal, FloodControl & Spillway), Various Barangays, Tabaco City Contract ID No. CB_INFRA_2026-08-0003, 72103300,1, Lot (PR 1179, PhilGEPS Ref. No. 6281447) (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-var/)
+December 16, 2026
 
 -
-NOTICE OF AWARD (NOA)- to ST. DOMINIC PHARMACY, Medical Supplies and Laboratory Instrument, for the Supply and Delivery of Dengue Kit for CHU. (PR 2128, PhilGEPS Ref. No. 13301191) (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-st-dominic-pharmacy-medical-supplies-and-laboratory-instrument-for-the-supply-and-delivery-of-dengue-kit-for-chu-pr-2128-philgeps-ref-no-13301191/)
-December 15, 2026
+NOTICE TO PROCEED (NTP)- FIRST OMB CONSTRUCTION AND DEVELOPMENT CORP., Construction Projects, Rehabilitation of Various Risk Mitigating Structures Various Barangays, Tabaco City Contract ID No. CB_INFRA_2026-08-0002, 30190000,1, Lot (PR 1126, PhilGEPS Ref. No. 6256339) (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-first-omb-construction-and-development-corp-construction-projects-rehabilitation-of-various-risk-mitigating-structures-various-barangays-tabaco-city-contract-id-no-cb_inf/)
+December 16, 2026
 
 City Seal
 

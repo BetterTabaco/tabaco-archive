@@ -479,7 +479,7 @@ S |
 
 7 (https://tabacocity.com.ph/2026/12/07/) | 8 | 9 | 10 (https://tabacocity.com.ph/2026/12/10/) | 11 | 12 | 13 |
 
-14 | 15 (https://tabacocity.com.ph/2026/12/15/) | 16 | 17 | 18 | 19 | 20 |
+14 | 15 (https://tabacocity.com.ph/2026/12/15/) | 16 (https://tabacocity.com.ph/2026/12/16/) | 17 | 18 | 19 | 20 |
 
 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 
@@ -491,24 +491,24 @@ S |
 ##### Latest Posts
 
 -
-NOTICE OF AWARD (NOA)- to JOAQUINS NON-SPECIALIZED WHOLESALE TRADING, Janitorial Supplies, Supply & Delivery of Alcohol and Tissue for Executive Departments, 1, Lot (PR 2197, PhilGEPS Ref. No. 6322447) (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-joaquins-non-specialized-wholesale-trading-janitorial-supplies-supply-delivery-of-alcohol-and-tissue-for-executive-departments-1-lot-pr-2197-philgeps-ref-no-632/)
-December 15, 2026
+NOTICE TO PROCEED (NTP)- to GRELIPS CONSTRUCTION & DEVELOPMENT, Construction Projects, Repair / Rehabilitation of Various Infrastructure Projects (Irrigation Canal, FloodControl & Spillway), Various Barangays, Tabaco City Contract ID No. CB_INFRA_2026-08-0003, 72103300,1, Lot (PR 1179, PhilGEPS Ref. No. 6281447) (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-v/)
+December 16, 2026
 
 -
-NOTICE OF AWARD NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Supply & Delivery of Electrical Materials and Supplies for the Repair /Maintenance of Street Lights, City Plaza Perimeter Lights, Along Tabaco Ligao Road, Tabaco / Tiwi Road and Complex, etc., 1, Lot (PR 2147, PhilGEPS Ref. No. 6322388) (https://tabacocity.com.ph/2026/12/15/five-m-hardware-and-construction-supply-electrical-supplies-supply-delivery-of-electrical-materials-and-supplies-for-the-repair-maintenance-of-street-lights-city-plaza-perimeter-lights-alon/)
-December 15, 2026
+NOTICE OF AWARD (NOA)- to GRELIPS CONSTRUCTION & DEVELOPMENT, Construction Projects, Repair / Rehabilitation of Various Infrastructure Projects (Irrigation Canal, FloodControl & Spillway), Various Barangays, Tabaco City Contract ID No. CB_INFRA_2026-08-0003, 72103300,1, Lot (PR 1179, PhilGEPS Ref. No. 6281447) (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-var/)
+December 16, 2026
 
 -
-NOTICE OF AWARD (NOA)- to ST. DOMINIC PHARMACY, Medical Supplies and Laboratory Instrument, for the Supply and Delivery of Dengue Kit for CHU. (PR 2128, PhilGEPS Ref. No. 13301191) (https://tabacocity.com.ph/2026/12/15/notice-of-award-noa-to-st-dominic-pharmacy-medical-supplies-and-laboratory-instrument-for-the-supply-and-delivery-of-dengue-kit-for-chu-pr-2128-philgeps-ref-no-13301191/)
-December 15, 2026
+NOTICE TO PROCEED (NTP)- FIRST OMB CONSTRUCTION AND DEVELOPMENT CORP., Construction Projects, Rehabilitation of Various Risk Mitigating Structures Various Barangays, Tabaco City Contract ID No. CB_INFRA_2026-08-0002, 30190000,1, Lot (PR 1126, PhilGEPS Ref. No. 6256339) (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-first-omb-construction-and-development-corp-construction-projects-rehabilitation-of-various-risk-mitigating-structures-various-barangays-tabaco-city-contract-id-no-cb_inf/)
+December 16, 2026
 
 -
-NOTICE OF AWARD (NOA)- to KARANGAHAN CONSTRUCTION AND HARDWARE SUPPLIES, OPC, J.O.- Labor, Materials and Equipment Rental for Pasko Tabaqueno 2026 A RAY OF LIGHT: Christmas Decorations for the City Plaza and SP Park at Tabaco City. (https://tabacocity.com.ph/2026/12/10/notice-of-award-noa-to-karangahan-construction-and-hardware-supplies-opc-j-o-labor-materials-and-equipment-rental-for-pasko-tabaqueno-2026-a-ray-of-light-christmas-decorations-for-the-city-pl/)
-December 10, 2026
+NOTICE OF AWARD (NOA)- to COTTON CITY MARKETING CORP., Printing Services, Supply & Delivery of Polo Shirt with Print for SDO Tabaco City 24th FoundingAnniversary, 82121500, 2400, Piece (PR 2218, PhilGEPS Ref. No. 6314106) (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cotton-city-marketing-corp-printing-services-supply-delivery-of-polo-shirt-with-print-for-sdo-tabaco-city-24th-foundinganniversary-82121500-2400-piece-pr-2218-p/)
+December 16, 2026
 
 -
-NOTICE OF AWARD (NOA)- to FIVE M HARDWARE AND CONSTRUCTION SUPPLY, Construction Projects, JO – Labor, Equipment Rental and Materials for the Improvement of Slaughterhouse Facility at San Carlos, TabacoCity, ,1, Lot (PR 2238, PhilGEPS Ref. No. 6318452) (https://tabacocity.com.ph/2026/12/07/notice-of-award-noa-to-five-m-hardware-and-construction-supply-construction-projects-jo-labor-equipment-rental-and-materials-for-the-improvement-of-slaughterhouse-facility-at-san-carlos-tabac/)
-December 7, 2026
+NOTICE TO PROCEED (NTP)- to CPQ COMPUTER CENTER, Information Technology Parts & Accessories & Perip, Supply and Delivery of I.T. Supplies for the Executive Departments of the City Government of Tabaco, General Services Office, Tabaco City with Contract ID CB_GOODS_2026-11-0020, 81160000, 1, Lot (PR 2188, PhilGEPS Ref. No. 6323530) (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-o/)
+December 16, 2026
 
 -
 
@@ -609,8 +609,8 @@ A summary of public access to the City Government of Tabaco document repository.
 
 ### Visitor Demographics
 
-- Male8
 - Female8
+- Male8
 - Prefer not to say1
 
 ### Visitor Locations
