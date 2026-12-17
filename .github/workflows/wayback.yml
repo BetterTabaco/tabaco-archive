@@ -1,25 +1,27 @@
-# Every 2 hours: submit the next batch of URLs to the Wayback Machine (about 100 minutes of work),
-# then commit the progress (wayback/state.tsv) and the record (wayback/ARCHIVED.tsv).
-# Once everything is archived, runs finish in seconds and commit nothing.
+# Submits the next batch of URLs to the Wayback Machine (about 170 minutes of work), commits the
+# progress (wayback/state.tsv) and the record (wayback/ARCHIVED.tsv), then starts the next batch
+# itself while links remain. GitHub often skips scheduled runs, so the schedule is only a backup that
+# restarts the chain if it stops. Once everything is archived, runs finish in seconds.
 name: wayback
 on:
   schedule:
     - cron: '41 */2 * * *'
   workflow_dispatch:
     inputs:
-      minutes: { description: 'Minutes of work', default: '100' }
+      minutes: { description: 'Minutes of work', default: '170' }
 permissions:
   contents: write
+  actions: write # to start the next batch
 concurrency: wayback
 jobs:
   wayback:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 190
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: node scripts/wayback.mjs --minutes "${{ inputs.minutes || '100' }}" | tail -n 12 | tee summary.txt
+      - run: node scripts/wayback.mjs --minutes "${{ inputs.minutes || '170' }}" | tail -n 12 | tee summary.txt
       - name: Commit progress
         if: always()
         run: |
@@ -32,3 +34,13 @@ jobs:
           git commit -q -m "Wayback: $(grep -o '^[0-9]* submitted' summary.txt || echo progress)" -m "$(cat report.txt)"
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 20; done
           exit 1
+      - name: Start the next batch
+        # Only when links remain and this batch saved something (so a Wayback outage doesn't loop).
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          left="$(node scripts/wayback.mjs --report | grep -o '[0-9]* to do' | awk '{s+=$1} END {print s+0}')"
+          done_now="$(grep -o '^[0-9]* submitted' summary.txt | grep -o '^[0-9]*' || echo 0)"
+          echo "$left to do; $done_now submitted this run."
+          if [ "$left" -gt 0 ] && [ "$done_now" -gt 0 ]; then gh workflow run wayback.yml --ref main; fi
