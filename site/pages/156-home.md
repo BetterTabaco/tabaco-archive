@@ -479,7 +479,7 @@ S |
 
 7 (https://tabacocity.com.ph/2026/12/07/) | 8 | 9 | 10 (https://tabacocity.com.ph/2026/12/10/) | 11 | 12 | 13 |
 
-14 | 15 (https://tabacocity.com.ph/2026/12/15/) | 16 (https://tabacocity.com.ph/2026/12/16/) | 17 | 18 | 19 | 20 |
+14 | 15 (https://tabacocity.com.ph/2026/12/15/) | 16 (https://tabacocity.com.ph/2026/12/16/) | 17 (https://tabacocity.com.ph/2026/12/17/) | 18 | 19 | 20 |
 
 21 | 22 | 23 | 24 | 25 | 26 | 27 |
 
@@ -491,24 +491,24 @@ S |
 ##### Latest Posts
 
 -
-NOTICE TO PROCEED (NTP)- to GRELIPS CONSTRUCTION & DEVELOPMENT, Construction Projects, Repair / Rehabilitation of Various Infrastructure Projects (Irrigation Canal, FloodControl & Spillway), Various Barangays, Tabaco City Contract ID No. CB_INFRA_2026-08-0003, 72103300,1, Lot (PR 1179, PhilGEPS Ref. No. 6281447) (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-v/)
-December 16, 2026
+NOTICE OF AWARD (NOA)- to GRELIPS CONSTRUCTION & DEVELOPMENT Construction Projects, Rehabilitation /Improvement of Various Roads, Various Barangays, Tabaco City, Contract ID No.CB_INFRA_2026-10-0007, 1, Lot (PR 1957, PhilGEPS Ref. No. 6324252) (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-grelips-construction-development-construction-projects-rehabilitation-improvement-of-various-roads-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-00/)
+December 17, 2026
 
 -
-NOTICE OF AWARD (NOA)- to GRELIPS CONSTRUCTION & DEVELOPMENT, Construction Projects, Repair / Rehabilitation of Various Infrastructure Projects (Irrigation Canal, FloodControl & Spillway), Various Barangays, Tabaco City Contract ID No. CB_INFRA_2026-08-0003, 72103300,1, Lot (PR 1179, PhilGEPS Ref. No. 6281447) (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-var/)
-December 16, 2026
+NOTICE TO PROCEED (NTP)- to AYZARIZ CORPORATION Construction Projects, Rehabilitation /Improvement of Various Streetlights, Various Barangays, Tabaco City, Contract ID No. CB_INFRA_2026-11-0010, 1, Lot (PR 2255, PhilGEPS Ref. No. 6324182) (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lo/)
+December 17, 2026
 
 -
-NOTICE TO PROCEED (NTP)- FIRST OMB CONSTRUCTION AND DEVELOPMENT CORP., Construction Projects, Rehabilitation of Various Risk Mitigating Structures Various Barangays, Tabaco City Contract ID No. CB_INFRA_2026-08-0002, 30190000,1, Lot (PR 1126, PhilGEPS Ref. No. 6256339) (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-first-omb-construction-and-development-corp-construction-projects-rehabilitation-of-various-risk-mitigating-structures-various-barangays-tabaco-city-contract-id-no-cb_inf/)
-December 16, 2026
+NOTICE OF AWARD (NOA)- to AYZARIZ CORPORATION Construction Projects, Rehabilitation /Improvement of Various Streetlights, Various Barangays, Tabaco City, Contract ID No. CB_INFRA_2026-11-0010, 1, Lot (PR 2255, PhilGEPS Ref. No. 6324182) (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lot/)
+December 17, 2026
 
 -
-NOTICE OF AWARD (NOA)- to COTTON CITY MARKETING CORP., Printing Services, Supply & Delivery of Polo Shirt with Print for SDO Tabaco City 24th FoundingAnniversary, 82121500, 2400, Piece (PR 2218, PhilGEPS Ref. No. 6314106) (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cotton-city-marketing-corp-printing-services-supply-delivery-of-polo-shirt-with-print-for-sdo-tabaco-city-24th-foundinganniversary-82121500-2400-piece-pr-2218-p/)
-December 16, 2026
+World Mental Health Month (https://tabacocity.com.ph/2026/12/17/world-mental-health-month/)
+December 17, 2026
 
 -
-NOTICE TO PROCEED (NTP)- to CPQ COMPUTER CENTER, Information Technology Parts & Accessories & Perip, Supply and Delivery of I.T. Supplies for the Executive Departments of the City Government of Tabaco, General Services Office, Tabaco City with Contract ID CB_GOODS_2026-11-0020, 81160000, 1, Lot (PR 2188, PhilGEPS Ref. No. 6323530) (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-o/)
-December 16, 2026
+60 YEARS OF LOVE, A LIFETIME OF COMMITMENT: CELEBRATING DIAMOND WEDDING ANNIVERSARIES! (https://tabacocity.com.ph/2026/12/17/60-years-of-love-a-lifetime-of-commitment-celebrating-diamond-wedding-anniversaries/)
+December 17, 2026
 
 -
 
@@ -586,7 +586,7 @@ Schools Division Office - Tabaco City
 
 A summary of public access to the City Government of Tabaco document repository.
 
-17Visitor Access Records
+18Visitor Access Records
 
 0Document Downloads
 
@@ -601,7 +601,7 @@ A summary of public access to the City Government of Tabaco document repository.
 ### Visitor Age Groups
 
 - Under 180
-- 18–246
+- 18–247
 - 25–345
 - 35–443
 - 45–591
@@ -609,7 +609,7 @@ A summary of public access to the City Government of Tabaco document repository.
 
 ### Visitor Demographics
 
-- Female8
+- Female9
 - Male8
 - Prefer not to say1
 
@@ -617,7 +617,7 @@ A summary of public access to the City Government of Tabaco document repository.
 
 -
 Tabaco City
-10
+11
 
 -
 Bacoor City

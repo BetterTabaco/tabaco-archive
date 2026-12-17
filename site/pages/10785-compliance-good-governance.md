@@ -72,53 +72,53 @@ Coming Soon
 - All Post
 - Bids and Awards Committee
 
-## NOTICE TO PROCEED (NTP)- to GRELIPS CONSTRUCTION & DEVELOPMENT, Construction Projects, Repair / Rehabilitation of Various Infrastructure Projects (Irrigation Canal,… (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-v/)
+## NOTICE OF AWARD (NOA)- to GRELIPS CONSTRUCTION & DEVELOPMENT Construction Projects, Rehabilitation /Improvement of Various Roads, Various Barangays, Tabaco City,… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-grelips-construction-development-construction-projects-rehabilitation-improvement-of-various-roads-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-00/)
 
-December 16, 2026/
+December 17, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-v/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-grelips-construction-development-construction-projects-rehabilitation-improvement-of-various-roads-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-00/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-v/)
+Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-grelips-construction-development-construction-projects-rehabilitation-improvement-of-various-roads-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-00/)
 
-## NOTICE OF AWARD (NOA)- to GRELIPS CONSTRUCTION & DEVELOPMENT, Construction Projects, Repair / Rehabilitation of Various Infrastructure Projects (Irrigation Canal,… (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-var/)
+## NOTICE TO PROCEED (NTP)- to AYZARIZ CORPORATION Construction Projects, Rehabilitation /Improvement of Various Streetlights, Various Barangays, Tabaco City, Contract ID… (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lo/)
 
-December 16, 2026/
+December 17, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-var/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lo/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-var/)
+Read More (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lo/)
 
-## NOTICE TO PROCEED (NTP)- FIRST OMB CONSTRUCTION AND DEVELOPMENT CORP., Construction Projects, Rehabilitation of Various Risk Mitigating Structures Various Barangays,… (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-first-omb-construction-and-development-corp-construction-projects-rehabilitation-of-various-risk-mitigating-structures-various-barangays-tabaco-city-contract-id-no-cb_inf/)
+## NOTICE OF AWARD (NOA)- to AYZARIZ CORPORATION Construction Projects, Rehabilitation /Improvement of Various Streetlights, Various Barangays, Tabaco City, Contract ID… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lot/)
 
-December 16, 2026/
+December 17, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-first-omb-construction-and-development-corp-construction-projects-rehabilitation-of-various-risk-mitigating-structures-various-barangays-tabaco-city-contract-id-no-cb_inf/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lot/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-first-omb-construction-and-development-corp-construction-projects-rehabilitation-of-various-risk-mitigating-structures-various-barangays-tabaco-city-contract-id-no-cb_inf/)
+Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lot/)
 
-## NOTICE OF AWARD (NOA)- to COTTON CITY MARKETING CORP., Printing Services, Supply & Delivery of Polo Shirt with Print for… (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cotton-city-marketing-corp-printing-services-supply-delivery-of-polo-shirt-with-print-for-sdo-tabaco-city-24th-foundinganniversary-82121500-2400-piece-pr-2218-p/)
+## NOTICE OF AWARD (NOA)- to O.R. ROCHA CONSTRUCTIONS AND SUPPLY, Construction Projects, Improvement of Central Material Recovery Facility, Brgy. San… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-o-r-rocha-constructions-and-supply-construction-projects-improvement-of-central-material-recovery-facility-brgy-san-vicente-tabaco-city-contract-id-no-cb_infra_2026-1/)
 
-December 16, 2026/
+December 17, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cotton-city-marketing-corp-printing-services-supply-delivery-of-polo-shirt-with-print-for-sdo-tabaco-city-24th-foundinganniversary-82121500-2400-piece-pr-2218-p/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-o-r-rocha-constructions-and-supply-construction-projects-improvement-of-central-material-recovery-facility-brgy-san-vicente-tabaco-city-contract-id-no-cb_infra_2026-1/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cotton-city-marketing-corp-printing-services-supply-delivery-of-polo-shirt-with-print-for-sdo-tabaco-city-24th-foundinganniversary-82121500-2400-piece-pr-2218-p/)
+Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-o-r-rocha-constructions-and-supply-construction-projects-improvement-of-central-material-recovery-facility-brgy-san-vicente-tabaco-city-contract-id-no-cb_infra_2026-1/)
 
-## NOTICE TO PROCEED (NTP)- to CPQ COMPUTER CENTER, Information Technology Parts & Accessories & Perip, Supply and Delivery of I.T.… (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-o/)
+## NOTICE OF AWARD (NOA)- to MUNTOPAR BUILDERS CORP., Construction Projects, Rehabilitation of Various Water Supply, Various Barangays, Tabaco City, Contract… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-muntopar-builders-corp-construction-projects-rehabilitation-of-various-water-supply-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-0008-1-lot-pr-218/)
 
-December 16, 2026/
+December 17, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-o/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-muntopar-builders-corp-construction-projects-rehabilitation-of-various-water-supply-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-0008-1-lot-pr-218/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-o/)
+Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-muntopar-builders-corp-construction-projects-rehabilitation-of-various-water-supply-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-0008-1-lot-pr-218/)
 
-## NOTICE OF AWARD (NOA)- to CPQ COMPUTER CENTER, Information Technology Parts & Accessories & Perip, Supply and Delivery of I.T.… (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-of/)
+## NOTICE OF AWARD (NOA)- MQR CONSTRUCTION AND SUPPLIES Civil Works, Completion of Tabaco Super Health Center Brgy. San Vicente, Tabaco… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-mqr-construction-and-supplies-civil-works-completion-of-tabaco-super-health-center-brgy-san-vicente-tabaco-city-contractid-no-cb_infra_2026-09-0004-72000000-1lot-pr-1126/)
 
-December 16, 2026/
+December 17, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-of/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-mqr-construction-and-supplies-civil-works-completion-of-tabaco-super-health-center-brgy-san-vicente-tabaco-city-contractid-no-cb_infra_2026-09-0004-72000000-1lot-pr-1126/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-cpq-computer-center-information-technology-parts-accessories-perip-supply-and-delivery-of-i-t-supplies-for-the-executive-departments-of-the-city-government-of/)
+Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-mqr-construction-and-supplies-civil-works-completion-of-tabaco-super-health-center-brgy-san-vicente-tabaco-city-contractid-no-cb_infra_2026-09-0004-72000000-1lot-pr-1126/)
 
 Load More (https://tabacocity.com.ph/wp-json/wp/v2/pages/page/2/?per_page=100&page=2&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle%2Ccontent%2Cexcerpt)
 

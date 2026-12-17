@@ -2,7 +2,7 @@
 title: "Open Information"
 link: "https://tabacocity.com.ph/open-information/"
 date: "2026-03-26T13:09:38"
-modified: "2026-11-23T15:20:53"
+modified: "2026-12-17T11:03:13"
 id: 10793
 ---
 (https://tabacocity.com.ph/)
@@ -107,16 +107,16 @@ LGU Tabaco publishes official reports, budgets, and project updates regularly. C
 ##### Recent Posts
 
 -
-NOTICE TO PROCEED (NTP)- to GRELIPS CONSTRUCTION & DEVELOPMENT, Construction Projects, Repair / Rehabilitation of Various Infrastructure Projects (Irrigation Canal, FloodControl & Spillway), Various Barangays, Tabaco City Contract ID No. CB_INFRA_2026-08-0003, 72103300,1, Lot (PR 1179, PhilGEPS Ref. No. 6281447) (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-v/)
-December 16, 2026
+NOTICE OF AWARD (NOA)- to GRELIPS CONSTRUCTION & DEVELOPMENT Construction Projects, Rehabilitation /Improvement of Various Roads, Various Barangays, Tabaco City, Contract ID No.CB_INFRA_2026-10-0007, 1, Lot (PR 1957, PhilGEPS Ref. No. 6324252) (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-grelips-construction-development-construction-projects-rehabilitation-improvement-of-various-roads-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-00/)
+December 17, 2026
 
 -
-NOTICE OF AWARD (NOA)- to GRELIPS CONSTRUCTION & DEVELOPMENT, Construction Projects, Repair / Rehabilitation of Various Infrastructure Projects (Irrigation Canal, FloodControl & Spillway), Various Barangays, Tabaco City Contract ID No. CB_INFRA_2026-08-0003, 72103300,1, Lot (PR 1179, PhilGEPS Ref. No. 6281447) (https://tabacocity.com.ph/2026/12/16/notice-of-award-noa-to-grelips-construction-development-construction-projects-repair-rehabilitation-of-various-infrastructure-projects-irrigation-canal-floodcontrol-spillway-var/)
-December 16, 2026
+NOTICE TO PROCEED (NTP)- to AYZARIZ CORPORATION Construction Projects, Rehabilitation /Improvement of Various Streetlights, Various Barangays, Tabaco City, Contract ID No. CB_INFRA_2026-11-0010, 1, Lot (PR 2255, PhilGEPS Ref. No. 6324182) (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lo/)
+December 17, 2026
 
 -
-NOTICE TO PROCEED (NTP)- FIRST OMB CONSTRUCTION AND DEVELOPMENT CORP., Construction Projects, Rehabilitation of Various Risk Mitigating Structures Various Barangays, Tabaco City Contract ID No. CB_INFRA_2026-08-0002, 30190000,1, Lot (PR 1126, PhilGEPS Ref. No. 6256339) (https://tabacocity.com.ph/2026/12/16/notice-to-proceed-ntp-first-omb-construction-and-development-corp-construction-projects-rehabilitation-of-various-risk-mitigating-structures-various-barangays-tabaco-city-contract-id-no-cb_inf/)
-December 16, 2026
+NOTICE OF AWARD (NOA)- to AYZARIZ CORPORATION Construction Projects, Rehabilitation /Improvement of Various Streetlights, Various Barangays, Tabaco City, Contract ID No. CB_INFRA_2026-11-0010, 1, Lot (PR 2255, PhilGEPS Ref. No. 6324182) (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lot/)
+December 17, 2026
 
 City Seal
 
