@@ -107,16 +107,16 @@ LGU Tabaco publishes official reports, budgets, and project updates regularly. C
 ##### Recent Posts
 
 -
-NOTICE OF AWARD (NOA)- to GRELIPS CONSTRUCTION & DEVELOPMENT Construction Projects, Rehabilitation /Improvement of Various Roads, Various Barangays, Tabaco City, Contract ID No.CB_INFRA_2026-10-0007, 1, Lot (PR 1957, PhilGEPS Ref. No. 6324252) (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-grelips-construction-development-construction-projects-rehabilitation-improvement-of-various-roads-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-00/)
-December 17, 2026
+𝟮-𝗗𝗔𝗬 𝗣𝗥𝗘-𝗘𝗠𝗣𝗟𝗢𝗬𝗠𝗘𝗡𝗧 𝗠𝗘𝗗𝗜𝗖𝗔𝗟 𝗘𝗫𝗔𝗠𝗜𝗡𝗔𝗧𝗜𝗢𝗡 𝗙𝗢𝗥 𝗘𝗣𝗦𝗢𝗡 𝗣𝗥𝗘𝗖𝗜𝗦𝗜𝗢𝗡, 𝗜𝗡𝗖. (https://tabacocity.com.ph/2026/12/18/%f0%9d%9f%ae-%f0%9d%97%97%f0%9d%97%94%f0%9d%97%ac-%f0%9d%97%a3%f0%9d%97%a5%f0%9d%97%98-%f0%9d%97%98%f0%9d%97%a0%f0%9d%97%a3%f0%9d%97%9f%f0%9d%97%a2%f0%9d%97%ac%f0%9d%97%a0%f0%9d%97%98%f0%9d%97%a1/)
+December 18, 2026
 
 -
-NOTICE TO PROCEED (NTP)- to AYZARIZ CORPORATION Construction Projects, Rehabilitation /Improvement of Various Streetlights, Various Barangays, Tabaco City, Contract ID No. CB_INFRA_2026-11-0010, 1, Lot (PR 2255, PhilGEPS Ref. No. 6324182) (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lo/)
-December 17, 2026
+𝗠𝗔𝗬 𝗣𝗟𝗔𝗡𝗢 𝗡𝗔 𝗣𝗔𝗥𝗔 𝗦𝗔 𝗖𝗢𝗠𝗠𝗨𝗡𝗜𝗧𝗬 𝗖𝗢𝗟𝗟𝗘𝗚𝗘 𝗦𝗔 𝗧𝗔𝗕𝗔𝗖𝗢 𝗖𝗜𝗧𝗬! (https://tabacocity.com.ph/2026/12/18/%f0%9d%97%a0%f0%9d%97%94%f0%9d%97%ac-%f0%9d%97%a3%f0%9d%97%9f%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%a2-%f0%9d%97%a1%f0%9d%97%94-%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%a5%f0%9d%97%94-%f0%9d%97%a6%f0%9d%97%94/)
+December 18, 2026
 
 -
-NOTICE OF AWARD (NOA)- to AYZARIZ CORPORATION Construction Projects, Rehabilitation /Improvement of Various Streetlights, Various Barangays, Tabaco City, Contract ID No. CB_INFRA_2026-11-0010, 1, Lot (PR 2255, PhilGEPS Ref. No. 6324182) (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lot/)
-December 17, 2026
+𝗣𝗔𝗦𝗞𝗢𝗡𝗚 𝗠𝗔𝗬 𝗣𝗔𝗚𝗠𝗔𝗠𝗔𝗛𝗔𝗟: 𝗠𝗔𝗬𝗢𝗥 𝗥𝗘𝗬 𝗝𝗢𝗜𝗡𝗦 𝗔𝗠𝗦 𝗥𝗘𝗡𝗔𝗟 𝗖𝗔𝗥𝗘’𝗦 𝗖𝗛𝗥𝗜𝗦𝗧𝗠𝗔𝗦 𝗚𝗜𝗙𝗧-𝗚𝗜𝗩𝗜𝗡𝗚 𝗙𝗢𝗥 𝗗𝗜𝗔𝗟𝗬𝗦𝗜𝗦 𝗣𝗔𝗧𝗜𝗘𝗡𝗧𝗦! (https://tabacocity.com.ph/2026/12/18/%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%a6%f0%9d%97%9e%f0%9d%97%a2%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a0%f0%9d%97%94%f0%9d%97%ac-%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%9a%f0%9d%97%a0%f0%9d%97%94%f0%9d%97%a0/)
+December 18, 2026
 
 City Seal
 

@@ -69,6 +69,25 @@ Weather Update
 
 Search
 
+(https://tabacocity.com.ph/?tabaco_advisory=daily-monitoring-of-weather-and-mayon-volcano-as-of-0830-am-december-18-2026&tabaco_advisory_view=23007)
+
+Weather Update
+
+Important
+
+##
+
+Daily Monitoring of Weather and Mayon Volcano as of 08:30 AM, December 18, 2026 (https://tabacocity.com.ph/?tabaco_advisory=daily-monitoring-of-weather-and-mayon-volcano-as-of-0830-am-december-18-2026&tabaco_advisory_view=23007)
+
+Date: December 18, 2026
+
+Office: Tabaco City Disaster Risk Reduction and Management Office
+
+Area: All Barangays
+
+Read Full Advisory →
+(https://tabacocity.com.ph/?tabaco_advisory=daily-monitoring-of-weather-and-mayon-volcano-as-of-0830-am-december-18-2026&tabaco_advisory_view=23007)
+
 (https://tabacocity.com.ph/?tabaco_advisory=daily-monitoring-of-weather-and-mayon-volcano-as-of-0815-am-december-17-2026&tabaco_advisory_view=22925)
 
 Weather Update
@@ -220,25 +239,6 @@ Area: All Barangays
 
 Read Full Advisory →
 (https://tabacocity.com.ph/?tabaco_advisory=daily-monitoring-of-weather-and-mayon-volcano-hazards-as-of-0830-am-december-04-2026&tabaco_advisory_view=22556)
-
-(https://tabacocity.com.ph/?tabaco_advisory=daily-monitoring-of-weather-and-mayon-volcano-hazards-as-of-0830-am-december-03-2026&tabaco_advisory_view=22523)
-
-Weather Update
-
-Important
-
-##
-
-Daily Monitoring of Weather and Mayon Volcano Hazards as of 08:30 AM, December 03, 2026 (https://tabacocity.com.ph/?tabaco_advisory=daily-monitoring-of-weather-and-mayon-volcano-hazards-as-of-0830-am-december-03-2026&tabaco_advisory_view=22523)
-
-Date: December 3, 2026
-
-Office: Tabaco City Disaster Risk Reduction and Management Office
-
-Area: All Barangays
-
-Read Full Advisory →
-(https://tabacocity.com.ph/?tabaco_advisory=daily-monitoring-of-weather-and-mayon-volcano-hazards-as-of-0830-am-december-03-2026&tabaco_advisory_view=22523)
 
 1 (/wp-json/wp/v2/pages?per_page=100&page=1&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle%2Ccontent%2Cexcerpt&adv_page=1)
 

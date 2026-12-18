@@ -72,53 +72,53 @@ Coming Soon
 - All Post
 - Bids and Awards Committee
 
-## NOTICE OF AWARD (NOA)- to GRELIPS CONSTRUCTION & DEVELOPMENT Construction Projects, Rehabilitation /Improvement of Various Roads, Various Barangays, Tabaco City,… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-grelips-construction-development-construction-projects-rehabilitation-improvement-of-various-roads-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-00/)
+## NOTICE TO PROCEED (NTP)- to SFM SALES CORPORATION Vehicles, SUPPLY & DELIVERY OF TWO (2) UNITS BRAND-NEW MOTOR VEHICLES Contract… (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-sfm-sales-corporation-vehicles-supply-delivery-of-two-2-units-brand-new-motor-vehicles-contract-idcb_goods_2026-09-0015-25100000-1-lot-pr-1360-1374-philgeps/)
 
 December 17, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-grelips-construction-development-construction-projects-rehabilitation-improvement-of-various-roads-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-00/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-sfm-sales-corporation-vehicles-supply-delivery-of-two-2-units-brand-new-motor-vehicles-contract-idcb_goods_2026-09-0015-25100000-1-lot-pr-1360-1374-philgeps/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-grelips-construction-development-construction-projects-rehabilitation-improvement-of-various-roads-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-00/)
+Read More (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-sfm-sales-corporation-vehicles-supply-delivery-of-two-2-units-brand-new-motor-vehicles-contract-idcb_goods_2026-09-0015-25100000-1-lot-pr-1360-1374-philgeps/)
 
-## NOTICE TO PROCEED (NTP)- to AYZARIZ CORPORATION Construction Projects, Rehabilitation /Improvement of Various Streetlights, Various Barangays, Tabaco City, Contract ID… (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lo/)
-
-December 17, 2026/
-
-No Comments (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lo/#respond)
-
-Read More (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lo/)
-
-## NOTICE OF AWARD (NOA)- to AYZARIZ CORPORATION Construction Projects, Rehabilitation /Improvement of Various Streetlights, Various Barangays, Tabaco City, Contract ID… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lot/)
+## NOTICE OF AWARD (NOA)- to SFM SALES CORPORATION Vehicles, SUPPLY & DELIVERY OF TWO (2) UNITS BRAND-NEW MOTOR VEHICLES Contract… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-sfm-sales-corporation-vehicles-supply-delivery-of-two-2-units-brand-new-motor-vehicles-contract-idcb_goods_2026-09-0015-25100000-1-lot-pr-1360-1374-philgeps-re/)
 
 December 17, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lot/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-sfm-sales-corporation-vehicles-supply-delivery-of-two-2-units-brand-new-motor-vehicles-contract-idcb_goods_2026-09-0015-25100000-1-lot-pr-1360-1374-philgeps-re/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-ayzariz-corporation-construction-projects-rehabilitation-improvement-of-various-streetlights-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-11-0010-1-lot/)
+Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-sfm-sales-corporation-vehicles-supply-delivery-of-two-2-units-brand-new-motor-vehicles-contract-idcb_goods_2026-09-0015-25100000-1-lot-pr-1360-1374-philgeps-re/)
 
-## NOTICE OF AWARD (NOA)- to O.R. ROCHA CONSTRUCTIONS AND SUPPLY, Construction Projects, Improvement of Central Material Recovery Facility, Brgy. San… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-o-r-rocha-constructions-and-supply-construction-projects-improvement-of-central-material-recovery-facility-brgy-san-vicente-tabaco-city-contract-id-no-cb_infra_2026-1/)
-
-December 17, 2026/
-
-No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-o-r-rocha-constructions-and-supply-construction-projects-improvement-of-central-material-recovery-facility-brgy-san-vicente-tabaco-city-contract-id-no-cb_infra_2026-1/#respond)
-
-Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-o-r-rocha-constructions-and-supply-construction-projects-improvement-of-central-material-recovery-facility-brgy-san-vicente-tabaco-city-contract-id-no-cb_infra_2026-1/)
-
-## NOTICE OF AWARD (NOA)- to MUNTOPAR BUILDERS CORP., Construction Projects, Rehabilitation of Various Water Supply, Various Barangays, Tabaco City, Contract… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-muntopar-builders-corp-construction-projects-rehabilitation-of-various-water-supply-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-0008-1-lot-pr-218/)
+## NOTICE TO PROCEED (NTP)- to COTTON CITY MARKETING CORP., Office Supplies and Devices, Supply & Delivery of Office Supplies for… (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-cotton-city-marketing-corp-office-supplies-and-devices-supply-delivery-of-office-supplies-for-the-executive-departments-of-the-city-government-of-tabaco-contract/)
 
 December 17, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-muntopar-builders-corp-construction-projects-rehabilitation-of-various-water-supply-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-0008-1-lot-pr-218/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-cotton-city-marketing-corp-office-supplies-and-devices-supply-delivery-of-office-supplies-for-the-executive-departments-of-the-city-government-of-tabaco-contract/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-muntopar-builders-corp-construction-projects-rehabilitation-of-various-water-supply-various-barangays-tabaco-city-contract-id-no-cb_infra_2026-10-0008-1-lot-pr-218/)
+Read More (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-cotton-city-marketing-corp-office-supplies-and-devices-supply-delivery-of-office-supplies-for-the-executive-departments-of-the-city-government-of-tabaco-contract/)
 
-## NOTICE OF AWARD (NOA)- MQR CONSTRUCTION AND SUPPLIES Civil Works, Completion of Tabaco Super Health Center Brgy. San Vicente, Tabaco… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-mqr-construction-and-supplies-civil-works-completion-of-tabaco-super-health-center-brgy-san-vicente-tabaco-city-contractid-no-cb_infra_2026-09-0004-72000000-1lot-pr-1126/)
+## NOTICE OF AWARD (NOA)- to COTTON CITY MARKETING CORP., Office Supplies and Devices, Supply & Delivery of Office Supplies for… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-cotton-city-marketing-corp-office-supplies-and-devices-supply-delivery-of-office-supplies-for-the-executive-departments-of-the-city-government-of-tabaco-contract-id/)
 
 December 17, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-mqr-construction-and-supplies-civil-works-completion-of-tabaco-super-health-center-brgy-san-vicente-tabaco-city-contractid-no-cb_infra_2026-09-0004-72000000-1lot-pr-1126/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-cotton-city-marketing-corp-office-supplies-and-devices-supply-delivery-of-office-supplies-for-the-executive-departments-of-the-city-government-of-tabaco-contract-id/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-mqr-construction-and-supplies-civil-works-completion-of-tabaco-super-health-center-brgy-san-vicente-tabaco-city-contractid-no-cb_infra_2026-09-0004-72000000-1lot-pr-1126/)
+Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-cotton-city-marketing-corp-office-supplies-and-devices-supply-delivery-of-office-supplies-for-the-executive-departments-of-the-city-government-of-tabaco-contract-id/)
+
+## NOTICE OF AWARD (NOA)- to ALBAY COMPUTER & ELECTRONICS, SUPPLIES AND REPAIRS Office Equipment, Supply & Delivery of Laptop and… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-laptop-and-printers-for-executive-departments-under-semi-expendable-exp-1/)
+
+December 17, 2026/
+
+No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-laptop-and-printers-for-executive-departments-under-semi-expendable-exp-1/#respond)
+
+Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-laptop-and-printers-for-executive-departments-under-semi-expendable-exp-1/)
+
+## NOTICE OF AWARD (NOA)- to ALBAY COMPUTER & ELECTRONICS, SUPPLIES AND REPAIRS Office Equipment, Supply & Delivery of Various Office… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-various-office-equipments-for-cho-1-lot-pr-1712-philgeps-ref-no-632445/)
+
+December 17, 2026/
+
+No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-various-office-equipments-for-cho-1-lot-pr-1712-philgeps-ref-no-632445/#respond)
+
+Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-various-office-equipments-for-cho-1-lot-pr-1712-philgeps-ref-no-632445/)
 
 Load More (https://tabacocity.com.ph/wp-json/wp/v2/pages/page/2/?per_page=100&page=2&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle%2Ccontent%2Cexcerpt)
 
