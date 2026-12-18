@@ -12,9 +12,25 @@ on:
 permissions:
   contents: write
   actions: write # to start the next batch
-concurrency: wayback
+# One batch at a time. Backup runs have their own group, so they never wait behind the chain.
+concurrency: wayback${{ github.event_name == 'schedule' && '-backup' || '' }}
 jobs:
+  # Scheduled runs only make sure the chain is alive: they restart it if no chain run is active.
+  backup:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Restart the chain if it stopped
+        run: |
+          active="$(gh run list --workflow wayback.yml --event workflow_dispatch --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length')"
+          if [ "$active" -gt 0 ]; then echo "The chain is running; nothing to do."
+          else echo "No batch is running; starting one."; gh workflow run wayback.yml --ref main; fi
   wayback:
+    if: github.event_name != 'schedule'
     runs-on: ubuntu-latest
     timeout-minutes: 190
     steps:
