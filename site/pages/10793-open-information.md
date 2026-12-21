@@ -107,15 +107,15 @@ LGU Tabaco publishes official reports, budgets, and project updates regularly. C
 ##### Recent Posts
 
 -
+Request for Quotation: Supply and Delivery of Drugs and Medicines for the Continuous Supply and Availability of Psychotropic Medicines for the Mental Health Office, RFQ No. 2026-1885, ABC: Php 1,198,755.00 (https://tabacocity.com.ph/2026/12/21/request-for-quotation-supply-and-delivery-of-drugs-and-medicines-for-the-continuous-supply-and-availability-of-psychotropic-medicines-for-the-mental-health-office/)
+December 21, 2026
+
+-
 𝟮-𝗗𝗔𝗬 𝗣𝗥𝗘-𝗘𝗠𝗣𝗟𝗢𝗬𝗠𝗘𝗡𝗧 𝗠𝗘𝗗𝗜𝗖𝗔𝗟 𝗘𝗫𝗔𝗠𝗜𝗡𝗔𝗧𝗜𝗢𝗡 𝗙𝗢𝗥 𝗘𝗣𝗦𝗢𝗡 𝗣𝗥𝗘𝗖𝗜𝗦𝗜𝗢𝗡, 𝗜𝗡𝗖. (https://tabacocity.com.ph/2026/12/18/%f0%9d%9f%ae-%f0%9d%97%97%f0%9d%97%94%f0%9d%97%ac-%f0%9d%97%a3%f0%9d%97%a5%f0%9d%97%98-%f0%9d%97%98%f0%9d%97%a0%f0%9d%97%a3%f0%9d%97%9f%f0%9d%97%a2%f0%9d%97%ac%f0%9d%97%a0%f0%9d%97%98%f0%9d%97%a1/)
 December 18, 2026
 
 -
 𝗠𝗔𝗬 𝗣𝗟𝗔𝗡𝗢 𝗡𝗔 𝗣𝗔𝗥𝗔 𝗦𝗔 𝗖𝗢𝗠𝗠𝗨𝗡𝗜𝗧𝗬 𝗖𝗢𝗟𝗟𝗘𝗚𝗘 𝗦𝗔 𝗧𝗔𝗕𝗔𝗖𝗢 𝗖𝗜𝗧𝗬! (https://tabacocity.com.ph/2026/12/18/%f0%9d%97%a0%f0%9d%97%94%f0%9d%97%ac-%f0%9d%97%a3%f0%9d%97%9f%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%a2-%f0%9d%97%a1%f0%9d%97%94-%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%a5%f0%9d%97%94-%f0%9d%97%a6%f0%9d%97%94/)
-December 18, 2026
-
--
-𝗣𝗔𝗦𝗞𝗢𝗡𝗚 𝗠𝗔𝗬 𝗣𝗔𝗚𝗠𝗔𝗠𝗔𝗛𝗔𝗟: 𝗠𝗔𝗬𝗢𝗥 𝗥𝗘𝗬 𝗝𝗢𝗜𝗡𝗦 𝗔𝗠𝗦 𝗥𝗘𝗡𝗔𝗟 𝗖𝗔𝗥𝗘’𝗦 𝗖𝗛𝗥𝗜𝗦𝗧𝗠𝗔𝗦 𝗚𝗜𝗙𝗧-𝗚𝗜𝗩𝗜𝗡𝗚 𝗙𝗢𝗥 𝗗𝗜𝗔𝗟𝗬𝗦𝗜𝗦 𝗣𝗔𝗧𝗜𝗘𝗡𝗧𝗦! (https://tabacocity.com.ph/2026/12/18/%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%a6%f0%9d%97%9e%f0%9d%97%a2%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a0%f0%9d%97%94%f0%9d%97%ac-%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%9a%f0%9d%97%a0%f0%9d%97%94%f0%9d%97%a0/)
 December 18, 2026
 
 City Seal

@@ -72,6 +72,14 @@ Coming Soon
 - All Post
 - Bids and Awards Committee
 
+## Request for Quotation: Supply and Delivery of Drugs and Medicines for the Continuous Supply and Availability of Psychotropic Medicines for… (https://tabacocity.com.ph/2026/12/21/request-for-quotation-supply-and-delivery-of-drugs-and-medicines-for-the-continuous-supply-and-availability-of-psychotropic-medicines-for-the-mental-health-office/)
+
+December 21, 2026/
+
+No Comments (https://tabacocity.com.ph/2026/12/21/request-for-quotation-supply-and-delivery-of-drugs-and-medicines-for-the-continuous-supply-and-availability-of-psychotropic-medicines-for-the-mental-health-office/#respond)
+
+Read More (https://tabacocity.com.ph/2026/12/21/request-for-quotation-supply-and-delivery-of-drugs-and-medicines-for-the-continuous-supply-and-availability-of-psychotropic-medicines-for-the-mental-health-office/)
+
 ## NOTICE TO PROCEED (NTP)- to SFM SALES CORPORATION Vehicles, SUPPLY & DELIVERY OF TWO (2) UNITS BRAND-NEW MOTOR VEHICLES Contract… (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-sfm-sales-corporation-vehicles-supply-delivery-of-two-2-units-brand-new-motor-vehicles-contract-idcb_goods_2026-09-0015-25100000-1-lot-pr-1360-1374-philgeps/)
 
 December 17, 2026/
@@ -111,14 +119,6 @@ December 17, 2026/
 No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-laptop-and-printers-for-executive-departments-under-semi-expendable-exp-1/#respond)
 
 Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-laptop-and-printers-for-executive-departments-under-semi-expendable-exp-1/)
-
-## NOTICE OF AWARD (NOA)- to ALBAY COMPUTER & ELECTRONICS, SUPPLIES AND REPAIRS Office Equipment, Supply & Delivery of Various Office… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-various-office-equipments-for-cho-1-lot-pr-1712-philgeps-ref-no-632445/)
-
-December 17, 2026/
-
-No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-various-office-equipments-for-cho-1-lot-pr-1712-philgeps-ref-no-632445/#respond)
-
-Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-various-office-equipments-for-cho-1-lot-pr-1712-philgeps-ref-no-632445/)
 
 Load More (https://tabacocity.com.ph/wp-json/wp/v2/pages/page/2/?per_page=100&page=2&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle%2Ccontent%2Cexcerpt)
 

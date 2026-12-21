@@ -481,7 +481,7 @@ S |
 
 14 | 15 (https://tabacocity.com.ph/2026/12/15/) | 16 (https://tabacocity.com.ph/2026/12/16/) | 17 (https://tabacocity.com.ph/2026/12/17/) | 18 (https://tabacocity.com.ph/2026/12/18/) | 19 | 20 |
 
-21 | 22 | 23 | 24 | 25 | 26 | 27 |
+21 (https://tabacocity.com.ph/2026/12/21/) | 22 | 23 | 24 | 25 | 26 | 27 |
 
 28 | 29 | 30 | 31 |
 |
@@ -489,6 +489,10 @@ S |
 &laquo; Nov (https://tabacocity.com.ph/2026/11/)
 
 ##### Latest Posts
+
+-
+Request for Quotation: Supply and Delivery of Drugs and Medicines for the Continuous Supply and Availability of Psychotropic Medicines for the Mental Health Office, RFQ No. 2026-1885, ABC: Php 1,198,755.00 (https://tabacocity.com.ph/2026/12/21/request-for-quotation-supply-and-delivery-of-drugs-and-medicines-for-the-continuous-supply-and-availability-of-psychotropic-medicines-for-the-mental-health-office/)
+December 21, 2026
 
 -
 𝟮-𝗗𝗔𝗬 𝗣𝗥𝗘-𝗘𝗠𝗣𝗟𝗢𝗬𝗠𝗘𝗡𝗧 𝗠𝗘𝗗𝗜𝗖𝗔𝗟 𝗘𝗫𝗔𝗠𝗜𝗡𝗔𝗧𝗜𝗢𝗡 𝗙𝗢𝗥 𝗘𝗣𝗦𝗢𝗡 𝗣𝗥𝗘𝗖𝗜𝗦𝗜𝗢𝗡, 𝗜𝗡𝗖. (https://tabacocity.com.ph/2026/12/18/%f0%9d%9f%ae-%f0%9d%97%97%f0%9d%97%94%f0%9d%97%ac-%f0%9d%97%a3%f0%9d%97%a5%f0%9d%97%98-%f0%9d%97%98%f0%9d%97%a0%f0%9d%97%a3%f0%9d%97%9f%f0%9d%97%a2%f0%9d%97%ac%f0%9d%97%a0%f0%9d%97%98%f0%9d%97%a1/)
@@ -504,10 +508,6 @@ December 18, 2026
 
 -
 𝗕𝗔𝗚𝗢𝗡𝗚 𝗣𝗔𝗦𝗜𝗟𝗜𝗗𝗔𝗗 𝗣𝗔𝗥𝗔 𝗦𝗔 𝗠𝗔𝗦 𝗠𝗔𝗔𝗬𝗢𝗦 𝗡𝗔 𝗦𝗘𝗥𝗕𝗜𝗦𝗬𝗢: 𝗠𝗧𝗥𝗖 𝗡𝗘𝗪 𝗕𝗨𝗜𝗟𝗗𝗜𝗡𝗚, 𝗣𝗜𝗡𝗔𝗚𝗧𝗨𝗨𝗡𝗔𝗡 𝗡𝗚 𝗣𝗔𝗡𝗦𝗜𝗡 𝗦𝗔 𝗠𝗔𝗟𝗜𝗡𝗔𝗢! (https://tabacocity.com.ph/2026/12/18/%f0%9d%97%95%f0%9d%97%94%f0%9d%97%9a%f0%9d%97%a2%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%a6%f0%9d%97%9c%f0%9d%97%9f%f0%9d%97%9c%f0%9d%97%97%f0%9d%97%94%f0%9d%97%97-%f0%9d%97%a3/)
-December 18, 2026
-
--
-𝗣𝗔𝗠𝗔𝗦𝗞𝗢𝗡𝗚 𝗛𝗔𝗡𝗗𝗢𝗚, 𝗛𝗔𝗧𝗜𝗗 𝗔𝗡𝗚 𝗘𝗦𝗣𝗜𝗥𝗜𝗧𝗨 𝗡𝗚 𝗣𝗔𝗚𝗕𝗔𝗕𝗔𝗛𝗔𝗚𝗜 𝗦𝗔 𝗖𝗢𝗥𝗠𝗜𝗗𝗔𝗟! (https://tabacocity.com.ph/2026/12/18/%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%a0%f0%9d%97%94%f0%9d%97%a6%f0%9d%97%9e%f0%9d%97%a2%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%9b%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%97%f0%9d%97%a2%f0%9d%97%9a-%f0%9d%97%9b/)
 December 18, 2026
 
 -
