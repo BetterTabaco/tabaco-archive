@@ -72,53 +72,53 @@ Coming Soon
 - All Post
 - Bids and Awards Committee
 
-## Request for Quotation: Supply and Delivery of Drugs and Medicines for the Continuous Supply and Availability of Psychotropic Medicines for… (https://tabacocity.com.ph/2026/12/21/request-for-quotation-supply-and-delivery-of-drugs-and-medicines-for-the-continuous-supply-and-availability-of-psychotropic-medicines-for-the-mental-health-office/)
+## NOTICE OF AWARD (NOA)- to KARANGAHAN CONSTRUCTION AND HARDWARE SUPPLY, OPC, for the J.O. Labor, Equipment Rental and Materials for… (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-karangahan-construction-and-hardware-supply-opc-for-the-j-o-labor-equipment-rental-and-materials-for-the-rehabilitation-of-sweet-potato-processing-facility-at-san-miguel/)
 
 December 21, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/21/request-for-quotation-supply-and-delivery-of-drugs-and-medicines-for-the-continuous-supply-and-availability-of-psychotropic-medicines-for-the-mental-health-office/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-karangahan-construction-and-hardware-supply-opc-for-the-j-o-labor-equipment-rental-and-materials-for-the-rehabilitation-of-sweet-potato-processing-facility-at-san-miguel/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/21/request-for-quotation-supply-and-delivery-of-drugs-and-medicines-for-the-continuous-supply-and-availability-of-psychotropic-medicines-for-the-mental-health-office/)
+Read More (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-karangahan-construction-and-hardware-supply-opc-for-the-j-o-labor-equipment-rental-and-materials-for-the-rehabilitation-of-sweet-potato-processing-facility-at-san-miguel/)
 
-## NOTICE TO PROCEED (NTP)- to SFM SALES CORPORATION Vehicles, SUPPLY & DELIVERY OF TWO (2) UNITS BRAND-NEW MOTOR VEHICLES Contract… (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-sfm-sales-corporation-vehicles-supply-delivery-of-two-2-units-brand-new-motor-vehicles-contract-idcb_goods_2026-09-0015-25100000-1-lot-pr-1360-1374-philgeps/)
+## NOTICE OF AWARD (NOA)- to ST. JOACHIM AND ANNE’S PHARMACY for the Supply and Delivery of Medical Equipment (Ultrasound Machine)… (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-st-joachim-and-annes-pharmacy-for-the-supply-and-delivery-of-medical-equipment-ultrasound-machine-for-city-health-office-pr-2323/)
 
-December 17, 2026/
+December 21, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-sfm-sales-corporation-vehicles-supply-delivery-of-two-2-units-brand-new-motor-vehicles-contract-idcb_goods_2026-09-0015-25100000-1-lot-pr-1360-1374-philgeps/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-st-joachim-and-annes-pharmacy-for-the-supply-and-delivery-of-medical-equipment-ultrasound-machine-for-city-health-office-pr-2323/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-sfm-sales-corporation-vehicles-supply-delivery-of-two-2-units-brand-new-motor-vehicles-contract-idcb_goods_2026-09-0015-25100000-1-lot-pr-1360-1374-philgeps/)
+Read More (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-st-joachim-and-annes-pharmacy-for-the-supply-and-delivery-of-medical-equipment-ultrasound-machine-for-city-health-office-pr-2323/)
 
-## NOTICE OF AWARD (NOA)- to SFM SALES CORPORATION Vehicles, SUPPLY & DELIVERY OF TWO (2) UNITS BRAND-NEW MOTOR VEHICLES Contract… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-sfm-sales-corporation-vehicles-supply-delivery-of-two-2-units-brand-new-motor-vehicles-contract-idcb_goods_2026-09-0015-25100000-1-lot-pr-1360-1374-philgeps-re/)
+## NOTICE OF AWARD (NOA)- to AIMS AGRI VENTURES, INC for the Supply and Delivery of Post-Harvest Farm Equipment (Mechanical Flatbed… (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-aims-agri-ventures-inc-for-the-supply-and-delivery-of-post-harvest-farm-equipment-mechanical-flatbed-dryer-for-the-city-ahriculture-office-pr-2322/)
 
-December 17, 2026/
+December 21, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-sfm-sales-corporation-vehicles-supply-delivery-of-two-2-units-brand-new-motor-vehicles-contract-idcb_goods_2026-09-0015-25100000-1-lot-pr-1360-1374-philgeps-re/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-aims-agri-ventures-inc-for-the-supply-and-delivery-of-post-harvest-farm-equipment-mechanical-flatbed-dryer-for-the-city-ahriculture-office-pr-2322/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-sfm-sales-corporation-vehicles-supply-delivery-of-two-2-units-brand-new-motor-vehicles-contract-idcb_goods_2026-09-0015-25100000-1-lot-pr-1360-1374-philgeps-re/)
+Read More (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-aims-agri-ventures-inc-for-the-supply-and-delivery-of-post-harvest-farm-equipment-mechanical-flatbed-dryer-for-the-city-ahriculture-office-pr-2322/)
 
-## NOTICE TO PROCEED (NTP)- to COTTON CITY MARKETING CORP., Office Supplies and Devices, Supply & Delivery of Office Supplies for… (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-cotton-city-marketing-corp-office-supplies-and-devices-supply-delivery-of-office-supplies-for-the-executive-departments-of-the-city-government-of-tabaco-contract/)
+## NOTICE OF AWARD (NOA) – to KARANGAHAN CONSTRUCTION AND HARDWARE SUPPLY OPC for the J.O. Labor, Equipment Rental and Materials… (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-karangahan-construction-and-hardware-supply-opc-for-the-j-o-labor-equipment-rental-and-materials-for-the-operation-and-maintenance-of-farm-to-market-road-hacienda-to-rawis/)
 
-December 17, 2026/
+December 21, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-cotton-city-marketing-corp-office-supplies-and-devices-supply-delivery-of-office-supplies-for-the-executive-departments-of-the-city-government-of-tabaco-contract/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-karangahan-construction-and-hardware-supply-opc-for-the-j-o-labor-equipment-rental-and-materials-for-the-operation-and-maintenance-of-farm-to-market-road-hacienda-to-rawis/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/17/notice-to-proceed-ntp-to-cotton-city-marketing-corp-office-supplies-and-devices-supply-delivery-of-office-supplies-for-the-executive-departments-of-the-city-government-of-tabaco-contract/)
+Read More (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-karangahan-construction-and-hardware-supply-opc-for-the-j-o-labor-equipment-rental-and-materials-for-the-operation-and-maintenance-of-farm-to-market-road-hacienda-to-rawis/)
 
-## NOTICE OF AWARD (NOA)- to COTTON CITY MARKETING CORP., Office Supplies and Devices, Supply & Delivery of Office Supplies for… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-cotton-city-marketing-corp-office-supplies-and-devices-supply-delivery-of-office-supplies-for-the-executive-departments-of-the-city-government-of-tabaco-contract-id/)
+## NOTICE OF AWARD (NOA) to O.R. ROCHA Construction and Supply for the J.O.- Labor, Material and Equipment Rental for Landscaping… (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-o-r-rocha-construction-and-supply-for-the-j-o-labor-material-and-equipment-rental-for-landscaping-and-construction-of-karangahan-wellness-park-at-karangahan-blvd-tabaco-c/)
 
-December 17, 2026/
+December 21, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-cotton-city-marketing-corp-office-supplies-and-devices-supply-delivery-of-office-supplies-for-the-executive-departments-of-the-city-government-of-tabaco-contract-id/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-o-r-rocha-construction-and-supply-for-the-j-o-labor-material-and-equipment-rental-for-landscaping-and-construction-of-karangahan-wellness-park-at-karangahan-blvd-tabaco-c/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-cotton-city-marketing-corp-office-supplies-and-devices-supply-delivery-of-office-supplies-for-the-executive-departments-of-the-city-government-of-tabaco-contract-id/)
+Read More (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-o-r-rocha-construction-and-supply-for-the-j-o-labor-material-and-equipment-rental-for-landscaping-and-construction-of-karangahan-wellness-park-at-karangahan-blvd-tabaco-c/)
 
-## NOTICE OF AWARD (NOA)- to ALBAY COMPUTER & ELECTRONICS, SUPPLIES AND REPAIRS Office Equipment, Supply & Delivery of Laptop and… (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-laptop-and-printers-for-executive-departments-under-semi-expendable-exp-1/)
+## NOTICE OF AWARD (NOA)- to ARAL LAMPARA AT MUSIKA SOUND SYSTEM SERVICES for the Rental of Sound System with LED… (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-aral-lampara-at-musika-sound-system-services-for-the-rental-of-sound-system-with-led-wall-for-pasko-tabaqueno-2026-pr-2274/)
 
-December 17, 2026/
+December 21, 2026/
 
-No Comments (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-laptop-and-printers-for-executive-departments-under-semi-expendable-exp-1/#respond)
+No Comments (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-aral-lampara-at-musika-sound-system-services-for-the-rental-of-sound-system-with-led-wall-for-pasko-tabaqueno-2026-pr-2274/#respond)
 
-Read More (https://tabacocity.com.ph/2026/12/17/notice-of-award-noa-to-albay-computer-electronics-supplies-and-repairs-office-equipment-supply-delivery-of-laptop-and-printers-for-executive-departments-under-semi-expendable-exp-1/)
+Read More (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-aral-lampara-at-musika-sound-system-services-for-the-rental-of-sound-system-with-led-wall-for-pasko-tabaqueno-2026-pr-2274/)
 
 Load More (https://tabacocity.com.ph/wp-json/wp/v2/pages/page/2/?per_page=100&page=2&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle%2Ccontent%2Cexcerpt)
 

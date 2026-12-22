@@ -107,16 +107,16 @@ LGU Tabaco publishes official reports, budgets, and project updates regularly. C
 ##### Recent Posts
 
 -
-Request for Quotation: Supply and Delivery of Drugs and Medicines for the Continuous Supply and Availability of Psychotropic Medicines for the Mental Health Office, RFQ No. 2026-1885, ABC: Php 1,198,755.00 (https://tabacocity.com.ph/2026/12/21/request-for-quotation-supply-and-delivery-of-drugs-and-medicines-for-the-continuous-supply-and-availability-of-psychotropic-medicines-for-the-mental-health-office/)
+NOTICE OF AWARD (NOA)- to KARANGAHAN CONSTRUCTION AND HARDWARE SUPPLY, OPC, for the J.O. Labor, Equipment Rental and Materials for the Rehabilitation of Sweet Potato Processing Facility at San Miguel Island, Brgy. Hacienda, San Miguel, Tabaco City (PR 2283) (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-karangahan-construction-and-hardware-supply-opc-for-the-j-o-labor-equipment-rental-and-materials-for-the-rehabilitation-of-sweet-potato-processing-facility-at-san-miguel/)
 December 21, 2026
 
 -
-𝟮-𝗗𝗔𝗬 𝗣𝗥𝗘-𝗘𝗠𝗣𝗟𝗢𝗬𝗠𝗘𝗡𝗧 𝗠𝗘𝗗𝗜𝗖𝗔𝗟 𝗘𝗫𝗔𝗠𝗜𝗡𝗔𝗧𝗜𝗢𝗡 𝗙𝗢𝗥 𝗘𝗣𝗦𝗢𝗡 𝗣𝗥𝗘𝗖𝗜𝗦𝗜𝗢𝗡, 𝗜𝗡𝗖. (https://tabacocity.com.ph/2026/12/18/%f0%9d%9f%ae-%f0%9d%97%97%f0%9d%97%94%f0%9d%97%ac-%f0%9d%97%a3%f0%9d%97%a5%f0%9d%97%98-%f0%9d%97%98%f0%9d%97%a0%f0%9d%97%a3%f0%9d%97%9f%f0%9d%97%a2%f0%9d%97%ac%f0%9d%97%a0%f0%9d%97%98%f0%9d%97%a1/)
-December 18, 2026
+NOTICE OF AWARD (NOA)- to ST. JOACHIM AND ANNE’S PHARMACY for the Supply and Delivery of Medical Equipment (Ultrasound Machine) for City Health Office (PR 2323) (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-st-joachim-and-annes-pharmacy-for-the-supply-and-delivery-of-medical-equipment-ultrasound-machine-for-city-health-office-pr-2323/)
+December 21, 2026
 
 -
-𝗠𝗔𝗬 𝗣𝗟𝗔𝗡𝗢 𝗡𝗔 𝗣𝗔𝗥𝗔 𝗦𝗔 𝗖𝗢𝗠𝗠𝗨𝗡𝗜𝗧𝗬 𝗖𝗢𝗟𝗟𝗘𝗚𝗘 𝗦𝗔 𝗧𝗔𝗕𝗔𝗖𝗢 𝗖𝗜𝗧𝗬! (https://tabacocity.com.ph/2026/12/18/%f0%9d%97%a0%f0%9d%97%94%f0%9d%97%ac-%f0%9d%97%a3%f0%9d%97%9f%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%a2-%f0%9d%97%a1%f0%9d%97%94-%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%a5%f0%9d%97%94-%f0%9d%97%a6%f0%9d%97%94/)
-December 18, 2026
+NOTICE OF AWARD (NOA)- to AIMS AGRI VENTURES, INC for the Supply and Delivery of Post-Harvest Farm Equipment (Mechanical Flatbed Dryer) for the City Agriculture Office. (PR 2322) (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-aims-agri-ventures-inc-for-the-supply-and-delivery-of-post-harvest-farm-equipment-mechanical-flatbed-dryer-for-the-city-ahriculture-office-pr-2322/)
+December 21, 2026
 
 City Seal
 
