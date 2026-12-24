@@ -2,7 +2,7 @@
 title: "Open Information"
 link: "https://tabacocity.com.ph/open-information/"
 date: "2026-03-26T13:09:38"
-modified: "2026-12-17T11:03:13"
+modified: "2026-12-23T16:08:19"
 id: 10793
 ---
 (https://tabacocity.com.ph/)
@@ -118,69 +118,68 @@ December 21, 2026
 NOTICE OF AWARD (NOA)- to AIMS AGRI VENTURES, INC for the Supply and Delivery of Post-Harvest Farm Equipment (Mechanical Flatbed Dryer) for the City Agriculture Office. (PR 2322) (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-aims-agri-ventures-inc-for-the-supply-and-delivery-of-post-harvest-farm-equipment-mechanical-flatbed-dryer-for-the-city-ahriculture-office-pr-2322/)
 December 21, 2026
 
+-
+NOTICE OF AWARD (NOA) – to KARANGAHAN CONSTRUCTION AND HARDWARE SUPPLY OPC for the J.O. Labor, Equipment Rental and Materials for the Operation and Maintenance of Farm to Market Road Hacienda to Rawis Section at San Miguel Island, Tabaco City (PR 2123) (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-karangahan-construction-and-hardware-supply-opc-for-the-j-o-labor-equipment-rental-and-materials-for-the-operation-and-maintenance-of-farm-to-market-road-hacienda-to-rawis/)
+December 21, 2026
+
 City Seal
 
-##
-Key Symbols and Meanings
+## Key Symbols and Meanings
 
-Every element of the official Seal of Tabaco City represents the city's identity, heritage, industries, natural resources, and the values that continue to shape its people and community.
-
-01
+Every element of the official Seal of Tabaco City represents
+the city's identity, heritage, industries, natural resources,
+and the values that continue to shape its people and community.
 
 ### Mayon Volcano
 
-The iconic Mayon Volcano represents the city's breathtaking natural landscape and serves as one of its most recognizable landmarks.
+The iconic Mayon Volcano represents the city's breathtaking
+natural landscape and serves as one of its most recognizable landmarks.
 
 Represents
-
-Natural beauty, strength, resilience, and the enduring spirit of the people of Tabaco City.
-
-02
+Natural beauty, strength, resilience, and the enduring
+spirit of the people of Tabaco City.
 
 ### Abaca Industry
 
-Abaca reflects Tabaco City's long-standing reputation as one of the country's important producers of high-quality abaca fiber.
+Abaca reflects Tabaco City's long-standing reputation as
+one of the country's important producers of high-quality abaca fiber.
 
 Represents
-
-Livelihood, craftsmanship, agricultural excellence, and economic prosperity.
-
-03
+Livelihood, craftsmanship, agricultural excellence,
+and economic prosperity.
 
 ### Ocean & Coastal Elements
 
-The surrounding sea highlights the city's coastal location and its close relationship with marine resources.
+The surrounding sea highlights the city's coastal location
+and its close relationship with marine resources.
 
 Represents
-
 Fishing, maritime trade, tourism, and harmony with nature.
-
-04
 
 ### Metalcraft & Industry
 
-Traditional tools and industrial symbols recognize Tabaco City's well-known craftsmanship in producing knives, bolos, and other metal products.
+Traditional tools and industrial symbols recognize
+Tabaco City's well-known craftsmanship in producing
+knives, bolos, and other metal products.
 
 Represents
-
 Skill, innovation, entrepreneurship, and local industry.
-
-05
 
 ### Official Circular Seal
 
-The outer ring bearing the words "City of Tabaco" and "Philippines" identifies the city's official seal and authority.
+The outer ring bearing the words "City of Tabaco"
+and "Philippines" identifies the city's official seal and authority.
 
 Represents
-
-Unity, local governance, public service, and the official identity of Tabaco City.
-
-06
+Unity, local governance, public service, and the
+official identity of Tabaco City.
 
 ### Progress and Development
 
-The seal reflects Tabaco City's commitment to sustainable growth, quality public service, and the continuous development of its communities.
+The seal reflects Tabaco City's commitment to sustainable
+growth, quality public service, and the continuous
+development of its communities.
 
 Represents
-
-Progress, good governance, innovation, and a brighter future for every Tabaqueño.
+Progress, good governance, innovation, and a brighter
+future for every Tabaqueño.

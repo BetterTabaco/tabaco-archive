@@ -2,7 +2,7 @@
 title: "Home"
 link: "https://tabacocity.com.ph/"
 date: "2025-07-14T01:02:57"
-modified: "2026-12-09T15:41:07"
+modified: "2026-12-23T13:16:39"
 id: 156
 ---
 (https://tabacocity.com.ph/)
@@ -99,225 +99,11 @@ Tabaco Offices
 
 (https://tabacocity.com.ph/tabaco-city-offices/)
 
--
+(https://tabacocity.com.ph/boss-directory/)
 
--
+Directory
 
--
-
-City Government of Tabaco
-
-##
-BOSS Office Directory
-
-###
-Business One-Stop Shop
-
-Your guide to the participating offices of the
-Business One-Stop Shop (BOSS)
-of the City Government of Tabaco.
-
-Find the office you need, view contact information,
-and learn more about the services and assistance
-available for business registration, permits,
-clearances, assessments, and other related
-requirements.
-
-Whether you are starting a new business,
-renewing an existing permit, or completing additional
-business requirements, the BOSS Directory
-helps you identify the appropriate office and get
-the information you need before visiting City Hall.
-
-Tabaco City Hall, Brgy. Quinale Cabasan
-
-Monday–Friday, 8:00 AM–5:00 PM
-
-10 Participating Offices
-
-Business Permit Assistance
-
-Office Contact Information
-
-Service & Office Details
-
-View BOSS Directory
-
-View Citizen's Charters — BPLU & OBO
-
-UPDATED
-
-Business One-Stop Shop
-
-###
-BOSS Office Directory
-
-City Government of Tabaco
-
-####
-Participating Offices
-
-Find the appropriate office and contact
-information for your business requirements.
-
-10 Offices
-
-01
-
-####
-Business Permits and Licensing Unit (BPLU)
-
-Assists business owners with business permit
-applications, renewals, licensing requirements,
-and related business registration concerns.
-
-0999-458-8789
-
-tabacobplu@gmail.com
-(mailto:tabacobplu@gmail.com)
-
-02
-
-####
-City Treasurer's Office
-
-Handles local business taxes, fees, payments,
-assessments, and other treasury-related
-requirements associated with business permits.
-
-0926-656-2825
-
-ctolgutabaco@gmail.com
-(mailto:ctolgutabaco@gmail.com)
-
-03
-
-####
-City Assessor's Office
-
-Provides assessment-related services and
-property information required for certain
-business and local government transactions.
-
-0929-461-3222
-
-lgutabaco.cityassessorsoffice@gmail.com
-(mailto:lgutabaco.cityassessorsoffice@gmail.com)
-
-04
-
-####
-City Architect's Office
-
-Provides architectural and technical assistance
-concerning building design, plans, construction
-requirements, development projects, and other
-architecture-related concerns.
-
-4/F Tabaco City Hall Annex Building
-
-0969-267-7128
-
-cityarchitectlbo.tabaco@gmail.com
-(mailto:cityarchitectlbo.tabaco@gmail.com)
-
-05
-
-####
-City Engineering Office
-
-Assists with engineering-related requirements,
-technical concerns, infrastructure matters,
-and other services connected with business
-establishments.
-
-0918-229-3563
-
-Official email not provided
-
-06
-
-####
-City Planning and Development Office
-
-Provides planning, zoning, development,
-land-use, and related clearances and information
-required for business activities.
-
-0906-302-6423
-
-tabacocity_cpdo@yahoo.com
-(mailto:tabacocity_cpdo@yahoo.com)
-
-07
-
-####
-City Environment and Natural Resources Office (CENRO)
-
-Assists with environmental and natural
-resource-related requirements, clearances,
-and compliance concerns for establishments.
-
-2/F Tabaco City Hall Presidencia Building
-
-0921-403-8993
-
-tabacocenro@gmail.com
-(mailto:tabacocenro@gmail.com)
-
-08
-
-####
-Economic Enterprises Management Unit (EEMU)
-
-Supports the management and operation of
-city economic enterprises and related
-business requirements and services.
-
-EEMU Office, Divino Rostro, Tabaco City
-
-0927-214-4939
-
-tabacocityeemu@gmail.com
-(mailto:tabacocityeemu@gmail.com)
-
-09
-
-####
-City Health Office (CHO) — Sanitation Unit
-
-Assists establishments with sanitation,
-health-related requirements, sanitary permits,
-inspections, and public health compliance.
-
-CHO Building, Ruivivar St., Tayhi, Tabaco City
-
-0997-655-8682
-
-chutabaco.4511@gmail.com
-(mailto:chutabaco.4511@gmail.com)
-
-10
-
-####
-Bureau of Fire Protection (BFP)
-
-Handles fire safety inspections, clearances,
-certifications, and other fire safety
-requirements for business establishments.
-
-0939 915 1789
-
-Official email not provided
-
-No office found matching your search.
-
-Need Assistance?
-
-Visit the appropriate office for your specific
-business requirement. For updated requirements,
-procedures, and schedules, please coordinate
-directly with the concerned office.
+(https://tabacocity.com.ph/boss-directory/)
 
 ## Citizens Charter
 
@@ -333,20 +119,22 @@ View Citizen’s Charter
 
 (https://heyzine.com/flip-book/180dd67c6c.html)
 
-##
-Official Facebook Page
+f
 
-###
-Hon. Reynaldo B. Bragais
+OFFICIAL FACEBOOK UPDATES
 
-Follow the official Facebook page of the City Mayor to receive verified announcements,
-government programs, public advisories, community activities, and important updates
-from the City Government of Tabaco.
+Stay informed with the latest verified announcements, government
+programs, public advisories, community activities, and important
+updates from the City Government of Tabaco through the
 
-Visit Official Facebook Page
+Official Facebook Page of Hon. Reynaldo B. Bragais, City Mayor of Tabaco
+(https://www.facebook.com/reybbragais).
+
+FOLLOW FOR OFFICIAL ANNOUNCEMENTS
+
+Visit Facebook Page
+↗
 (https://www.facebook.com/reybbragais)
-
-Follow for verified announcements and public information.
 
 -
 
@@ -441,30 +229,6 @@ aleco.cares@gmail.com
 0908 677 3393
 0924 339 8581
 
--
-
-## Feedback and Complaints
-
-The City Government of Tabaco welcomes your suggestions, commendations,
-and complaints regarding the delivery of frontline services through the
-following channels:
-
-1
-
-### Email
-
-Send your suggestions, commendations, or complaints to
-
-citymayorsofficetabaco@gmail.com
-(mailto:citymayorsofficetabaco@gmail.com).
-
-2
-
-### Feedback / Suggestion Form
-
-Submit a Feedback Form at the Public Assistance/Complaint Desk
-(PACD), located at the City Hall Lobby.
-
 December 2026
 
 M |
@@ -509,6 +273,45 @@ December 21, 2026
 -
 NOTICE OF AWARD (NOA) to O.R. ROCHA Construction and Supply for the J.O.- Labor, Material and Equipment Rental for Landscaping and Construction of Karangahan Wellness Park at Karangahan Blvd. Tabaco City (PR 2279) (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-o-r-rocha-construction-and-supply-for-the-j-o-labor-material-and-equipment-rental-for-landscaping-and-construction-of-karangahan-wellness-park-at-karangahan-blvd-tabaco-c/)
 December 21, 2026
+
+▥
+
+DOCUMENT STATISTICS
+
+Explore the Resolutions and Ordinances Digital Repository statistics
+and gain an overview of the available legislative documents,
+including published resolutions, ordinances, and other document records
+of the City Government of Tabaco.
+
+RESOLUTIONS AND ORDINANCES REPOSITORY
+
+View Statistics
+↗
+(https://tabacocity.com.ph/document-statistics/)
+
+-
+
+## Feedback and Complaints
+
+The City Government of Tabaco welcomes your suggestions, commendations,
+and complaints regarding the delivery of frontline services through the
+following channels:
+
+1
+
+### Email
+
+Send your suggestions, commendations, or complaints to
+
+citymayorsofficetabaco@gmail.com
+(mailto:citymayorsofficetabaco@gmail.com).
+
+2
+
+### Feedback / Suggestion Form
+
+Submit a Feedback Form at the Public Assistance/Complaint Desk
+(PACD), located at the City Hall Lobby.
 
 -
 
@@ -581,62 +384,3 @@ Social Security System (SSS)
 Schools Division Office - Tabaco City
 ↗
 (https://www.depedtabacocity.com/)
-
-## Resolutions and Ordinances
-
-A summary of public access to the City Government of Tabaco document repository.
-
-19Visitor Access Records
-
-0Document Downloads
-
-0Published Documents
-
-0Ordinances
-
-0Resolutions
-
-5Locations Reported (Top 5)
-
-### Visitor Age Groups
-
-- Under 180
-- 18–247
-- 25–345
-- 35–444
-- 45–591
-- 60+2
-
-### Visitor Demographics
-
-- Female10
-- Male8
-- Prefer not to say1
-
-### Visitor Locations
-
--
-Tabaco City
-12
-
--
-Bacoor City
-2
-
--
-Bacacay
-1
-
--
-Bacacay, Albay
-1
-
--
-City Of Tabaco
-1
-
-### Most Downloaded Documents
-
-- No downloads recorded yet0
-
-Browse Ordinances and Resolutions (https://tabacocity.com.ph/ordinances-and-resolutions/)
