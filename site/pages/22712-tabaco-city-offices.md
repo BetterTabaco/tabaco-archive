@@ -61,3 +61,10 @@ Tabaco City Disaster Risk Reduction and Management Office
 View Office Records →
 
 (/wp-json/wp/v2/pages?per_page=100&page=1&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle%2Ccontent%2Cexcerpt&tco_office=22727)
+
+###
+Tabaco City Health Office
+
+View Office Records →
+
+(/wp-json/wp/v2/pages?per_page=100&page=1&_fields=id%2Cdate%2Cmodified%2Cslug%2Clink%2Ctitle%2Ccontent%2Cexcerpt&tco_office=23138)

@@ -9,6 +9,14 @@ News & Announcement
 
 ###
 
+𝗣𝗔𝗟𝗗𝗢 𝗔𝗡𝗚 𝗧𝗔𝗕𝗔𝗖𝗢! (https://tabacocity.com.ph/2026/12/29/%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%9f%f0%9d%97%97%f0%9d%97%a2-%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a7%f0%9d%97%94%f0%9d%97%95%f0%9d%97%94%f0%9d%97%96%f0%9d%97%a2/)
+
+###
+
+𝗧𝗨𝗟𝗢𝗡𝗚 𝗣𝗜𝗡𝗔𝗡𝗦𝗬𝗔𝗟 𝗣𝗔𝗥𝗔 𝗦𝗔 𝗠𝗚𝗔 𝗦𝗢𝗟𝗢 𝗣𝗔𝗥𝗘𝗡𝗧, 𝗜𝗣𝗜𝗡𝗔𝗠𝗔𝗛𝗔𝗚𝗜 𝗦𝗔 𝗧𝗔𝗕𝗔𝗖𝗢 𝗖𝗜𝗧𝗬! (https://tabacocity.com.ph/2026/12/29/%f0%9d%97%a7%f0%9d%97%a8%f0%9d%97%9f%f0%9d%97%a2%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a3%f0%9d%97%9c%f0%9d%97%a1%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%a6%f0%9d%97%ac%f0%9d%97%94%f0%9d%97%9f-%f0%9d%97%a3/)
+
+###
+
 𝟮-𝗗𝗔𝗬 𝗣𝗥𝗘-𝗘𝗠𝗣𝗟𝗢𝗬𝗠𝗘𝗡𝗧 𝗠𝗘𝗗𝗜𝗖𝗔𝗟 𝗘𝗫𝗔𝗠𝗜𝗡𝗔𝗧𝗜𝗢𝗡 𝗙𝗢𝗥 𝗘𝗣𝗦𝗢𝗡 𝗣𝗥𝗘𝗖𝗜𝗦𝗜𝗢𝗡, 𝗜𝗡𝗖. (https://tabacocity.com.ph/2026/12/18/%f0%9d%9f%ae-%f0%9d%97%97%f0%9d%97%94%f0%9d%97%ac-%f0%9d%97%a3%f0%9d%97%a5%f0%9d%97%98-%f0%9d%97%98%f0%9d%97%a0%f0%9d%97%a3%f0%9d%97%9f%f0%9d%97%a2%f0%9d%97%ac%f0%9d%97%a0%f0%9d%97%98%f0%9d%97%a1/)
 
 ###
@@ -38,14 +46,6 @@ News & Announcement
 ###
 
 𝗛𝗘𝗔𝗗𝗦 𝗨𝗣 𝗦𝗔 𝗣𝗢𝗪𝗘𝗥 𝗜𝗡𝗙𝗥𝗔𝗦𝗧𝗥𝗨𝗖𝗧𝗨𝗥𝗘: 𝗡𝗚𝗖𝗣 𝗠𝗔𝗧𝗧𝗘𝗥, 𝗧𝗜𝗡𝗔𝗟𝗔𝗞𝗔𝗬 𝗦𝗔 𝗖𝗢𝗠𝗠𝗜𝗧𝗧𝗘𝗘 𝗛𝗘𝗔𝗥𝗜𝗡𝗚! (https://tabacocity.com.ph/2026/12/18/%f0%9d%97%9b%f0%9d%97%98%f0%9d%97%94%f0%9d%97%97%f0%9d%97%a6-%f0%9d%97%a8%f0%9d%97%a3-%f0%9d%97%a6%f0%9d%97%94-%f0%9d%97%a3%f0%9d%97%a2%f0%9d%97%aa%f0%9d%97%98%f0%9d%97%a5-%f0%9d%97%9c%f0%9d%97%a1/)
-
-###
-
-World Mental Health Month (https://tabacocity.com.ph/2026/12/17/world-mental-health-month/)
-
-###
-
-60 YEARS OF LOVE, A LIFETIME OF COMMITMENT: CELEBRATING DIAMOND WEDDING ANNIVERSARIES! (https://tabacocity.com.ph/2026/12/17/60-years-of-love-a-lifetime-of-commitment-celebrating-diamond-wedding-anniversaries/)
 
 REPUBLIC OF THE PHILIPPINES
 

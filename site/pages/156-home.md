@@ -247,12 +247,20 @@ S |
 
 21 (https://tabacocity.com.ph/2026/12/21/) | 22 | 23 | 24 | 25 | 26 | 27 |
 
-28 | 29 | 30 | 31 |
+28 | 29 (https://tabacocity.com.ph/2026/12/29/) | 30 | 31 |
 |
 
 &laquo; Nov (https://tabacocity.com.ph/2026/11/)
 
 ##### Latest Posts
+
+-
+𝗣𝗔𝗟𝗗𝗢 𝗔𝗡𝗚 𝗧𝗔𝗕𝗔𝗖𝗢! (https://tabacocity.com.ph/2026/12/29/%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%9f%f0%9d%97%97%f0%9d%97%a2-%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a7%f0%9d%97%94%f0%9d%97%95%f0%9d%97%94%f0%9d%97%96%f0%9d%97%a2/)
+December 29, 2026
+
+-
+𝗧𝗨𝗟𝗢𝗡𝗚 𝗣𝗜𝗡𝗔𝗡𝗦𝗬𝗔𝗟 𝗣𝗔𝗥𝗔 𝗦𝗔 𝗠𝗚𝗔 𝗦𝗢𝗟𝗢 𝗣𝗔𝗥𝗘𝗡𝗧, 𝗜𝗣𝗜𝗡𝗔𝗠𝗔𝗛𝗔𝗚𝗜 𝗦𝗔 𝗧𝗔𝗕𝗔𝗖𝗢 𝗖𝗜𝗧𝗬! (https://tabacocity.com.ph/2026/12/29/%f0%9d%97%a7%f0%9d%97%a8%f0%9d%97%9f%f0%9d%97%a2%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a3%f0%9d%97%9c%f0%9d%97%a1%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%a6%f0%9d%97%ac%f0%9d%97%94%f0%9d%97%9f-%f0%9d%97%a3/)
+December 29, 2026
 
 -
 NOTICE OF AWARD (NOA)- to KARANGAHAN CONSTRUCTION AND HARDWARE SUPPLY, OPC, for the J.O. Labor, Equipment Rental and Materials for the Rehabilitation of Sweet Potato Processing Facility at San Miguel Island, Brgy. Hacienda, San Miguel, Tabaco City (PR 2283) (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-karangahan-construction-and-hardware-supply-opc-for-the-j-o-labor-equipment-rental-and-materials-for-the-rehabilitation-of-sweet-potato-processing-facility-at-san-miguel/)
@@ -264,14 +272,6 @@ December 21, 2026
 
 -
 NOTICE OF AWARD (NOA)- to AIMS AGRI VENTURES, INC for the Supply and Delivery of Post-Harvest Farm Equipment (Mechanical Flatbed Dryer) for the City Agriculture Office. (PR 2322) (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-aims-agri-ventures-inc-for-the-supply-and-delivery-of-post-harvest-farm-equipment-mechanical-flatbed-dryer-for-the-city-ahriculture-office-pr-2322/)
-December 21, 2026
-
--
-NOTICE OF AWARD (NOA) – to KARANGAHAN CONSTRUCTION AND HARDWARE SUPPLY OPC for the J.O. Labor, Equipment Rental and Materials for the Operation and Maintenance of Farm to Market Road Hacienda to Rawis Section at San Miguel Island, Tabaco City (PR 2123) (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-karangahan-construction-and-hardware-supply-opc-for-the-j-o-labor-equipment-rental-and-materials-for-the-operation-and-maintenance-of-farm-to-market-road-hacienda-to-rawis/)
-December 21, 2026
-
--
-NOTICE OF AWARD (NOA) to O.R. ROCHA Construction and Supply for the J.O.- Labor, Material and Equipment Rental for Landscaping and Construction of Karangahan Wellness Park at Karangahan Blvd. Tabaco City (PR 2279) (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-o-r-rocha-construction-and-supply-for-the-j-o-labor-material-and-equipment-rental-for-landscaping-and-construction-of-karangahan-wellness-park-at-karangahan-blvd-tabaco-c/)
 December 21, 2026
 
 ▥

@@ -45,7 +45,7 @@ Llorente St., Quinale-Cabasan, Tabaco City, Albay
 
 A summary of public access to the City Government of Tabaco document repository.
 
-19Visitor Access Records
+22Visitor Access Records
 
 0Document Downloads
 
@@ -60,23 +60,23 @@ A summary of public access to the City Government of Tabaco document repository.
 ### Visitor Age Groups
 
 - Under 180
-- 18–247
-- 25–345
+- 18–249
+- 25–346
 - 35–444
 - 45–591
 - 60+2
 
 ### Visitor Demographics
 
-- Female10
-- Male8
+- Female12
+- Male9
 - Prefer not to say1
 
 ### Visitor Locations
 
 -
 Tabaco City
-12
+14
 
 -
 Bacoor City
