@@ -247,12 +247,24 @@ S |
 
 21 (https://tabacocity.com.ph/2026/12/21/) | 22 | 23 | 24 | 25 | 26 | 27 |
 
-28 | 29 (https://tabacocity.com.ph/2026/12/29/) | 30 | 31 |
+28 | 29 (https://tabacocity.com.ph/2026/12/29/) | 30 (https://tabacocity.com.ph/2026/12/30/) | 31 |
 |
 
 &laquo; Nov (https://tabacocity.com.ph/2026/11/)
 
 ##### Latest Posts
+
+-
+𝗧𝗨𝗟𝗢𝗬-𝗧𝗨𝗟𝗢𝗬 𝗔𝗡𝗚 𝗦𝗘𝗥𝗕𝗜𝗦𝗬𝗢, 𝗦𝗨𝗦𝗨𝗟𝗜𝗧𝗜𝗡 𝗔𝗡𝗚 𝗕𝗔𝗪𝗔𝗧 𝗔𝗥𝗔𝗪 𝗡𝗚 𝟮𝟬𝟮𝟲! (https://tabacocity.com.ph/2026/12/30/%f0%9d%97%a7%f0%9d%97%a8%f0%9d%97%9f%f0%9d%97%a2%f0%9d%97%ac-%f0%9d%97%a7%f0%9d%97%a8%f0%9d%97%9f%f0%9d%97%a2%f0%9d%97%ac-%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a6%f0%9d%97%98%f0%9d%97%a5/)
+December 30, 2026
+
+-
+𝗠𝗚𝗔 𝗟𝗢𝗟𝗔 𝗔𝗧 𝗟𝗢𝗟𝗢, 𝗞𝗔𝗬𝗢 𝗡𝗔𝗠𝗔𝗡 𝗔𝗡𝗚 𝗠𝗔𝗬 𝗖𝗘𝗟𝗘𝗕𝗥𝗔𝗧𝗜𝗢𝗡! (https://tabacocity.com.ph/2026/12/30/%f0%9d%97%a0%f0%9d%97%9a%f0%9d%97%94-%f0%9d%97%9f%f0%9d%97%a2%f0%9d%97%9f%f0%9d%97%94-%f0%9d%97%94%f0%9d%97%a7-%f0%9d%97%9f%f0%9d%97%a2%f0%9d%97%9f%f0%9d%97%a2-%f0%9d%97%9e%f0%9d%97%94%f0%9d%97%ac/)
+December 30, 2026
+
+-
+𝗖𝗢𝗡𝗚𝗥𝗔𝗧𝗨𝗟𝗔𝗧𝗜𝗢𝗡𝗦, 𝗢𝗨𝗥 𝗡𝗘𝗪𝗟𝗬 𝗧𝗥𝗔𝗜𝗡𝗘𝗗 𝗣𝗔𝗗𝗝𝗔𝗞 𝗗𝗥𝗜𝗩𝗘𝗥𝗦! (https://tabacocity.com.ph/2026/12/30/%f0%9d%97%96%f0%9d%97%a2%f0%9d%97%a1%f0%9d%97%9a%f0%9d%97%a5%f0%9d%97%94%f0%9d%97%a7%f0%9d%97%a8%f0%9d%97%9f%f0%9d%97%94%f0%9d%97%a7%f0%9d%97%9c%f0%9d%97%a2%f0%9d%97%a1%f0%9d%97%a6-%f0%9d%97%a2/)
+December 30, 2026
 
 -
 𝗣𝗔𝗟𝗗𝗢 𝗔𝗡𝗚 𝗧𝗔𝗕𝗔𝗖𝗢! (https://tabacocity.com.ph/2026/12/29/%f0%9d%97%a3%f0%9d%97%94%f0%9d%97%9f%f0%9d%97%97%f0%9d%97%a2-%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a7%f0%9d%97%94%f0%9d%97%95%f0%9d%97%94%f0%9d%97%96%f0%9d%97%a2/)
@@ -261,18 +273,6 @@ December 29, 2026
 -
 𝗧𝗨𝗟𝗢𝗡𝗚 𝗣𝗜𝗡𝗔𝗡𝗦𝗬𝗔𝗟 𝗣𝗔𝗥𝗔 𝗦𝗔 𝗠𝗚𝗔 𝗦𝗢𝗟𝗢 𝗣𝗔𝗥𝗘𝗡𝗧, 𝗜𝗣𝗜𝗡𝗔𝗠𝗔𝗛𝗔𝗚𝗜 𝗦𝗔 𝗧𝗔𝗕𝗔𝗖𝗢 𝗖𝗜𝗧𝗬! (https://tabacocity.com.ph/2026/12/29/%f0%9d%97%a7%f0%9d%97%a8%f0%9d%97%9f%f0%9d%97%a2%f0%9d%97%a1%f0%9d%97%9a-%f0%9d%97%a3%f0%9d%97%9c%f0%9d%97%a1%f0%9d%97%94%f0%9d%97%a1%f0%9d%97%a6%f0%9d%97%ac%f0%9d%97%94%f0%9d%97%9f-%f0%9d%97%a3/)
 December 29, 2026
-
--
-NOTICE OF AWARD (NOA)- to KARANGAHAN CONSTRUCTION AND HARDWARE SUPPLY, OPC, for the J.O. Labor, Equipment Rental and Materials for the Rehabilitation of Sweet Potato Processing Facility at San Miguel Island, Brgy. Hacienda, San Miguel, Tabaco City (PR 2283) (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-karangahan-construction-and-hardware-supply-opc-for-the-j-o-labor-equipment-rental-and-materials-for-the-rehabilitation-of-sweet-potato-processing-facility-at-san-miguel/)
-December 21, 2026
-
--
-NOTICE OF AWARD (NOA)- to ST. JOACHIM AND ANNE’S PHARMACY for the Supply and Delivery of Medical Equipment (Ultrasound Machine) for City Health Office (PR 2323) (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-st-joachim-and-annes-pharmacy-for-the-supply-and-delivery-of-medical-equipment-ultrasound-machine-for-city-health-office-pr-2323/)
-December 21, 2026
-
--
-NOTICE OF AWARD (NOA)- to AIMS AGRI VENTURES, INC for the Supply and Delivery of Post-Harvest Farm Equipment (Mechanical Flatbed Dryer) for the City Agriculture Office. (PR 2322) (https://tabacocity.com.ph/2026/12/21/notice-of-award-noa-to-aims-agri-ventures-inc-for-the-supply-and-delivery-of-post-harvest-farm-equipment-mechanical-flatbed-dryer-for-the-city-ahriculture-office-pr-2322/)
-December 21, 2026
 
 ▥
 
