@@ -229,7 +229,7 @@ aleco.cares@gmail.com
 0908 677 3393
 0924 339 8581
 
-December 2026
+January 2027
 
 M |
 T |
@@ -239,18 +239,17 @@ F |
 S |
 S |
 
-| 1 | 2 (https://tabacocity.com.ph/2026/12/02/) | 3 (https://tabacocity.com.ph/2026/12/03/) | 4 (https://tabacocity.com.ph/2026/12/04/) | 5 (https://tabacocity.com.ph/2026/12/05/) | 6 |
+| 1 | 2 | 3 |
 
-7 (https://tabacocity.com.ph/2026/12/07/) | 8 | 9 | 10 (https://tabacocity.com.ph/2026/12/10/) | 11 | 12 | 13 |
+4 | 5 | 6 | 7 | 8 | 9 | 10 |
 
-14 | 15 (https://tabacocity.com.ph/2026/12/15/) | 16 (https://tabacocity.com.ph/2026/12/16/) | 17 (https://tabacocity.com.ph/2026/12/17/) | 18 (https://tabacocity.com.ph/2026/12/18/) | 19 | 20 |
+11 | 12 | 13 | 14 | 15 | 16 | 17 |
 
-21 (https://tabacocity.com.ph/2026/12/21/) | 22 | 23 | 24 | 25 | 26 | 27 |
+18 | 19 | 20 | 21 | 22 | 23 | 24 |
 
-28 | 29 (https://tabacocity.com.ph/2026/12/29/) | 30 (https://tabacocity.com.ph/2026/12/30/) | 31 |
-|
+25 | 26 | 27 | 28 | 29 | 30 | 31 |
 
-&laquo; Nov (https://tabacocity.com.ph/2026/11/)
+&laquo; Dec (https://tabacocity.com.ph/2026/12/)
 
 ##### Latest Posts
 
